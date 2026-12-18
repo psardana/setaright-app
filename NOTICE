@@ -1,0 +1,26 @@
+Setaright
+Copyright (C) 2026 Piyush Sardana and contributors
+Licensed under the GNU General Public License, version 3 or (at your option) any later version. See LICENSE.
+
+Parts that come from others, and their licences
+------------------------------------------------
+Letter templates (access, erasure, reminder; cs, el, es, fr, hr, it, nl, pt, ro, sv, and the special texts for church bodies, tracking companies and authorities)
+  Datenanfragen.de, https://github.com/datenanfragen/data, commit b483762. CC0-1.0. Converted by tools/letters/convert_datenanfragen.py.
+Company directory (downloaded by the person on a click)
+  Datenanfragen.de. CC0-1.0.
+France: list of organisations with a data protection officer (downloaded on a click)
+  CNIL via data.gouv.fr. Licence Ouverte 2.0 (Etalab). Source and date are shown on every record.
+Netherlands: My Data Done Right organisation database (downloaded on a click)
+  Bits of Freedom. CC0-1.0 (organisation database only; the site's texts are CC BY-NC-SA and are not used).
+Mail provider settings (third_party/ispdb)
+  Mozilla Thunderbird ISPDB. MPL-2.0. The files are included unchanged; their licence stays with them.
+Local AI model (downloaded on a click, not included)
+  Gemma 4, Google DeepMind. Apache License 2.0.
+AI server packed into release builds (not in this repository)
+  llama.cpp llama-server. MIT. See crates/setaright-app/llama/ and tools/notices/llama.cpp-LICENSE.txt.
+Database encryption
+  SQLCipher (BSD-3-Clause) with OpenSSL (Apache-2.0), built from source through the rusqlite crate.
+Rust crates
+  About 585 packages, all under permissive or file-level-copyleft licences compatible with GPL-3.0-or-later (MIT, Apache-2.0, BSD, ISC, Zlib, Unicode-3.0, MPL-2.0 and similar). No package is GPL-only or AGPL-only. The full list with licence texts is in crates/setaright-core/notices/THIRD-PARTY-NOTICES.txt, refreshed with tools/notices/make_notices.py.
+
+The name "Setaright" and its logo are not covered by the GPL. See TRADEMARKS.md.

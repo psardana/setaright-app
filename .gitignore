@@ -1,0 +1,27 @@
+# build output
+target/
+
+# model files (several GB, downloaded separately)
+models/
+*.gguf
+
+# the local store and anything fetched from a mailbox
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.db
+*.mbox
+
+.DS_Store
+
+# stores for tests with a real account
+data-*/
+crates/setaright-app/gen/
+__pycache__/
+*.pyc
+
+# llama.cpp files staged for a release build (tools/llama/stage.sh)
+crates/setaright-app/llama/*
+!crates/setaright-app/llama/README.txt

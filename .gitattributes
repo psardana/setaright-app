@@ -1,0 +1,2 @@
+# Third-party files are kept byte for byte as downloaded (see their SOURCE.md).
+third_party/** -text

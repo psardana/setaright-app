@@ -1,0 +1,49 @@
+{
+  "type": "object",
+  "properties": {
+    "evidence": {
+      "type": "string",
+      "maxLength": 400
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "auto_reply",
+        "acknowledged",
+        "id_requested",
+        "clarification_requested",
+        "extension_claimed",
+        "answered",
+        "refused",
+        "deleted",
+        "undeliverable",
+        "portal_requested",
+        "unclear"
+      ]
+    },
+    "ticket_number": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "id_kind": {
+      "type": "string",
+      "enum": [
+        "none",
+        "id_document_copy",
+        "confirmation_link_or_login",
+        "customer_or_contract_number",
+        "date_of_birth",
+        "postal_address",
+        "signed_letter",
+        "other"
+      ]
+    }
+  },
+  "required": [
+    "evidence",
+    "status",
+    "ticket_number",
+    "id_kind"
+  ],
+  "additionalProperties": false
+}

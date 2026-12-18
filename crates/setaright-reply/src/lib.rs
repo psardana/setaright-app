@@ -10,6 +10,7 @@
 
 pub mod deadline;
 pub mod email;
+pub mod evidence;
 pub mod html;
 pub mod labels;
 

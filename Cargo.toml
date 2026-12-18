@@ -1,0 +1,20 @@
+[workspace]
+resolver = "3"
+members = ["crates/setaright-reply"]
+
+[workspace.package]
+version = "0.2.0"
+edition = "2024"
+publish = false
+license = "GPL-3.0-or-later"
+repository = "https://github.com/psardana/setaright-app"
+authors = ["Piyush Sardana and contributors"]
+
+[workspace.dependencies]
+chrono = { version = "0.4.45", default-features = false, features = ["std", "serde"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+regex = "1.13.1"
+
+[profile.release]
+opt-level = 3

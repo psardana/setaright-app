@@ -8,6 +8,9 @@
 //! model ([`model`]); every label then has to pass the [`evidence`] check.
 //! [`deadline`] is separate date arithmetic and never sees a model.
 
+pub mod email;
+pub mod html;
 pub mod labels;
 
+pub use email::Email;
 pub use labels::{Classification, DecidedBy, EvidenceSource, Fields, IdKind, Status, Suggestion};

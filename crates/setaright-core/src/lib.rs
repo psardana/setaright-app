@@ -7,6 +7,7 @@
 
 
 pub mod http;
+pub mod providers;
 pub mod tls;
 
 

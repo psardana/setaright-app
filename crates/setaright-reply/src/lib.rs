@@ -11,6 +11,7 @@
 pub mod deadline;
 pub mod email;
 pub mod evidence;
+pub mod extract;
 pub mod html;
 pub mod labels;
 

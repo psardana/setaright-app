@@ -15,9 +15,11 @@ pub mod extract;
 pub mod html;
 pub mod labels;
 pub mod model;
+pub mod pipeline;
 pub mod rules;
 pub mod server;
 
 pub use email::Email;
 pub use labels::{Classification, DecidedBy, EvidenceSource, Fields, IdKind, Status, Suggestion};
 pub use model::ModelClient;
+pub use pipeline::{Outcome, classify};

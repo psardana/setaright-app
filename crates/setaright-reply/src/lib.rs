@@ -14,6 +14,7 @@ pub mod evidence;
 pub mod extract;
 pub mod html;
 pub mod labels;
+pub mod rules;
 
 pub use email::Email;
 pub use labels::{Classification, DecidedBy, EvidenceSource, Fields, IdKind, Status, Suggestion};

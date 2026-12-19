@@ -1,0 +1,59 @@
+[package]
+license.workspace = true
+repository.workspace = true
+name = "setaright-core"
+description = "Setaright engine: store, mail reading and sending, letters, deadlines status, sign-in, company directory. Used by the command line and the app."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[features]
+# Test helpers (throwaway mail servers, in-memory passwords) for the tests
+# of other crates in this workspace. Never on in a release build.
+test-support = []
+
+[dependencies]
+setaright-reply = { path = "../setaright-reply" }
+chrono.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+regex.workspace = true
+rusqlite = { version = "0.42.0", features = ["bundled-sqlcipher-vendored-openssl"] }
+async-imap = { version = "0.12.0", default-features = false, features = ["runtime-tokio"] }
+tokio = { version = "1.54.1", default-features = false, features = ["rt", "net", "time", "io-util"] }
+tokio-rustls = { version = "0.26.6", default-features = false, features = ["ring", "tls12"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+webpki-roots = "1.0.12"
+futures-util = "0.3.34"
+rcgen = "0.14.10"
+lettre = { version = "0.11.23", default-features = false, features = ["builder", "smtp-transport", "rustls-tls"] }
+rpassword = "7.5.5"
+zeroize = "1.9.1"
+form_urlencoded = "1.2.2"
+ring = "0.17.14"
+url = "2.5.8"
+base64 = "0.23.1"
+roxmltree = "0.21.2"
+bip39 = "3.0.0"
+# Letters on paper: the PDF, its built-in font, and that font's widths.
+krilla = { version = "0.8.2", default-features = false, features = ["simple-text"] }
+dejavu = "2.37.0"
+skrifa = "0.42.0"
+
+keyring-core = "1.0.1"
+fluent-bundle = "0.16.0"
+unic-langid = "0.9.6"
+# The system's preferred languages, for the screens' language until one is chosen.
+sys-locale = "0.3.2"
+# Version numbers of releases, for the update notice.
+semver = "1.0.28"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+apple-native-keyring-store = { version = "1.0.2", features = ["keychain"] }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+windows-native-keyring-store = "1.1.0"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+# Pure-Rust D-Bus client and crypto, so no system libraries are needed.
+zbus-secret-service-keyring-store = { version = "1.0.1", features = ["rt-tokio-crypto-rust"] }

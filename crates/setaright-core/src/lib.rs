@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! The Setaright engine, shared by the command-line program and the app.
+//!
+//! Everything that reads, decides, stores or sends lives here; the
+//! programs on top only ask the person and show results.
+
+
+
+
+

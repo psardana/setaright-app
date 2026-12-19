@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["crates/setaright-reply"]
+members = ["crates/setaright-reply", "crates/setaright-core"]
 
 [workspace.package]
 version = "0.2.0"

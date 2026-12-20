@@ -7,6 +7,7 @@
 
 
 pub mod http;
+pub mod imap_reader;
 pub mod ispdb;
 pub mod pdf;
 pub mod providers;

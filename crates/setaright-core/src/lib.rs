@@ -8,6 +8,7 @@
 
 pub mod http;
 pub mod ispdb;
+pub mod pdf;
 pub mod providers;
 pub mod secret;
 pub mod tls;

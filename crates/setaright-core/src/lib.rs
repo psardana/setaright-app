@@ -9,12 +9,16 @@ pub mod extra;
 mod special_texts;
 
 
+pub mod dbkey;
+pub mod discover;
 pub mod http;
 pub mod imap_reader;
 pub mod ispdb;
+pub mod oauth;
 pub mod pdf;
 pub mod providers;
 pub mod secret;
+pub mod store;
 pub mod templates;
 pub mod tls;
 

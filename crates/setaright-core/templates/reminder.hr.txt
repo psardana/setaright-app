@@ -1,0 +1,20 @@
+# Setaright template: reminder after the due date, Croatian. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}} {{due_date}} {{request_article}}
+# Wording from the Datenanfragen.de template hr/admonition.txt (CC0-1.0, commit b483762),
+# converted by tools/letters/convert_datenanfragen.py. Not yet reviewed by a lawyer.
+Subject: Podsjetnik: moj zahtjev od {{request_date}}
+
+Za: {{company}}
+Datum: {{today}}
+
+Poštovani,
+
+{{request_date}} poslao/poslala sam vam zahtjev na osnovi članka {{request_article}} Opće uredbe o zaštiti podataka.
+Nažalost, do sada nisam primio/primila odgovor. Prema Općoj uredbi o zaštiti podataka, članak 12(3), prva rečenica, time je premašen rok od mjesec dana.
+
+Molim vas da po primitku ove opomene odgovorite na moj zahtjev u roku od dva tjedna. Ako ne odgovorite na moj zahtjev u navedenom roku, zadržavam si pravo poduzeti pravne korake protiv vas i podnijeti žalbu nadležnom nadzornom tijelu.
+
+Hvala unaprijed.
+
+S poštovanjem,
+{{name}}

@@ -1,0 +1,36 @@
+# Setaright template: erasure request, French. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Wording from the Datenanfragen.de template fr/erasure-default.txt (CC0-1.0, commit b483762),
+# converted by tools/letters/convert_datenanfragen.py, plain spelling mistakes mended. Not yet reviewed by a lawyer.
+Subject: Demande d'effacement en vertu de l'article 17 du RGPD
+
+À : {{company}}
+Date : {{today}}
+
+À qui de droit :
+
+Je viens par la présente demander la suppression immédiate des données personnelles me concernant conformément à l'Article 17 du RGPD.
+
+Veuillez supprimer toutes les données personnelles me concernant comme défini par l'Article 4, alinéa 1 du RGPD.
+
+Si j'ai consenti au traitement de mes données à caractère personnel, je retire ce consentement par la présente.
+
+Je suis convaincu que les conditions énoncées à l'Article 17, alinéa 1, du RGPD sont remplies.
+
+Si vous avez communiqué les données à caractère personnel concernées à des tiers, vous devez communiquer ma demande de suppression de ces données, ainsi que toute référence à celles-ci, à chaque destinataire, conformément à l'Article 19 du RGPD. Veuillez également m'informer au sujet de ces destinataires.
+
+Si vous vous opposez à cette demande de suppression, vous devez me le justifier.
+
+Ma demande inclut explicitement tous les autres services et sociétés dont vous êtes le responsable du traitement en vertu de l'Article 4, alinéa 7, du RGPD.
+
+Conformément à l'Article 12, alinéa 3, du RGPD, vous devez me confirmer la suppression dans un délai raisonnable et, en tout état de cause, dans le mois qui suit la réception de la demande.
+
+J'inclus les informations suivantes nécessaires à mon identification :
+{{name}}
+{{address}}
+{{details}}
+
+Si vous ne répondez pas à ma demande dans le délai imparti, je me réserve le droit d'intenter une action en justice contre vous et d'introduire une plainte auprès de l'autorité de contrôle compétente.
+
+Cordialement,
+{{name}}

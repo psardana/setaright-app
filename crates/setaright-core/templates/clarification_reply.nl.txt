@@ -1,0 +1,22 @@
+# Setaright template: answer to a question back from the company, Dutch. Fixed wording; the answer itself is written by you.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Uw vraag over mijn verzoek van {{request_date}}
+
+Aan: {{company}}
+Datum: {{today}}
+
+Geachte heer/mevrouw,
+
+hartelijk dank voor uw bericht over mijn verzoek van {{request_date}}. U hebt mij om aanvullende informatie gevraagd. Mijn antwoord:
+
+[[Schrijf hier uw antwoord op de vraag van het bedrijf. Verwijder de haken en deze opmerking.]]
+
+Ik verzoek u mijn verzoek verder te behandelen. Als u nog iets van mij nodig hebt, laat mij dan precies weten welke gegevens u nodig hebt en waarom.
+
+Mijn gegevens:
+{{name}}
+{{address}}
+
+Met vriendelijke groet,
+{{name}}

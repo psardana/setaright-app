@@ -1,0 +1,22 @@
+# Setaright template: reminder after the due date, English. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}} {{due_date}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Reminder: my request of {{request_date}}
+
+To: {{company}}
+Date: {{today}}
+
+Dear Sir or Madam,
+
+On {{request_date}} I sent you a request under the General Data Protection Regulation (GDPR). By my calculation the period set by Article 12(3) GDPR ended on {{due_date}}. I have not yet received a substantive reply.
+
+Please respond to my request now.
+
+I note that I have the right to lodge a complaint with a data protection supervisory authority (Article 77 GDPR).
+
+To help you identify me:
+{{name}}
+{{address}}
+
+Yours faithfully,
+{{name}}

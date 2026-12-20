@@ -1,0 +1,22 @@
+# Setaright template: answer to a question back from the company, Czech. Fixed wording; the answer itself is written by you.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Váš dotaz k mé žádosti ze dne {{request_date}}
+
+Komu: {{company}}
+Datum: {{today}}
+
+Dobrý den,
+
+děkuji za Vaši zprávu k mé žádosti ze dne {{request_date}}. Požádali jste mě o doplňující informace. Moje odpověď:
+
+[[Sem napište odpověď na dotaz společnosti. Závorky a tuto poznámku smažte.]]
+
+Žádám Vás, abyste v řízení o mé žádosti pokračovali. Pokud od mě potřebujete ještě něco, sdělte mi prosím přesně, jaké údaje potřebujete a k čemu.
+
+Moje údaje:
+{{name}}
+{{address}}
+
+S pozdravem
+{{name}}

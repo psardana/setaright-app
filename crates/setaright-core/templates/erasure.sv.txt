@@ -1,0 +1,39 @@
+# Setaright template: erasure request, Swedish. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Machine-translated on 12 November 2026 from the English Datenanfragen.de template (CC0-1.0, commit b483762); not yet reviewed by a lawyer or a native speaker.
+Subject: Begäran om radering enligt artikel 17 i GDPR
+
+Till: {{company}}
+Datum: {{today}}
+
+Till den berörda organisationen:
+
+Härmed begär jag omedelbar radering av personuppgifter som rör mig enligt artikel 17 i GDPR.
+
+Vänligen radera alla personuppgifter som rör mig i den mening som avses i artikel 4.1 i GDPR.
+
+Om jag har lämnat samtycke till behandlingen av mina personuppgifter återkallar jag härmed detta samtycke för hela behandlingen.
+
+Jag anser att kraven i artikel 17.1 i GDPR är uppfyllda. Ni kan inte heller åberopa något undantag enligt artikel 17.3 i GDPR, särskilt eftersom jag inte är en offentlig person.
+
+Om ni har offentliggjort ovannämnda uppgifter är ni enligt artikel 17.2 i GDPR skyldiga att vidta alla rimliga åtgärder för att informera andra personuppgiftsansvariga, inklusive operatörer av sökmotorer, som behandlar de ovan angivna personuppgifterna om att jag har begärt radering av alla länkar, kopior eller replikeringar. Detta gäller inte bara exakta kopior av de berörda uppgifterna, utan även sådana från vilka information som ingår i de berörda uppgifterna kan härledas.
+
+Om ni har lämnat ut de berörda personuppgifterna till tredje part ska ni, enligt artikel 19 i GDPR, meddela varje mottagare min begäran om radering av de berörda personuppgifterna och av alla hänvisningar till dem. Vänligen informera mig även om dessa mottagare.
+
+Om ni invänder mot den begärda raderingen ska ni motivera detta för mig.
+
+Min begäran omfattar uttryckligen alla andra tjänster och företag för vilka ni är personuppgiftsansvarig enligt definitionen i artikel 4.7 i GDPR.
+
+Enligt artikel 12.3 i GDPR ska ni bekräfta raderingen för mig utan onödigt dröjsmål och under alla omständigheter inom en månad från det att begäran mottogs.
+
+Jag bifogar följande information som behövs för att identifiera mig:
+{{name}}
+{{address}}
+{{details}}
+
+Om ni inte besvarar min begäran inom den angivna perioden förbehåller jag mig rätten att vidta rättsliga åtgärder mot er och att klaga hos den ansvariga tillsynsmyndigheten.
+
+Tack på förhand.
+
+Med vänliga hälsningar,
+{{name}}

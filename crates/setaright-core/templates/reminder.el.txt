@@ -1,0 +1,18 @@
+# Setaright template: reminder after the due date, Greek. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}} {{due_date}} {{request_article}}
+# Wording from the Datenanfragen.de template el/admonition.txt (CC0-1.0, commit b483762),
+# converted by tools/letters/convert_datenanfragen.py, plain spelling mistakes mended. Not yet reviewed by a lawyer.
+Subject: Υπενθύμιση: το αίτημά μου της {{request_date}}
+
+Προς: {{company}}
+Ημερομηνία: {{today}}
+
+Προς κάθε ενδιαφερόμενο:
+
+στις {{request_date}} σας έστειλα ένα αίτημα σύμφωνα με το Άρθρο {{request_article}} του GDPR.
+Δυστυχώς, μέχρι στιγμής δεν έλαβα απάντηση. Επομένως, η περίοδος ενός μηνός σύμφωνα με το άρθρο 12 παράγραφος 3 εδάφιο 1 του GDPR έχει περάσει.
+
+Αυτός είναι ο λόγος για τον οποίο σας επικοινωνώ ξανά. Μετά την άφιξη αυτής της προτροπής, παρακαλώ απαντήστε επαρκώς στο αίτημά μου μέσα σε δύο εβδομάδες. Διαφορετικά, διατηρώ το δικαίωμα να κινηθώ δικαστικά εναντίον σας και να υποβάλω καταγγελία στην αρμόδια εποπτική αρχή.
+
+Με εκτίμηση,
+{{name}}

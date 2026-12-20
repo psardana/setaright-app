@@ -1,0 +1,22 @@
+# Setaright template: reply to a request for proof of identity, Swedish. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Machine-translated from id_reply.en.txt on 12 November 2026. Not yet reviewed by a lawyer or a native speaker.
+Subject: Er begäran om bevis på min identitet med anledning av min begäran av den {{request_date}}
+
+Till: {{company}}
+Datum: {{today}}
+
+Till den berörda organisationen:
+
+Ni har begärt att jag visar bevis på min identitet i samband med min begäran av den {{request_date}}.
+
+Enligt artikel 12.6 i GDPR får ytterligare information som behövs för att bekräfta identiteten begäras om det finns rimliga skäl att tvivla på identiteten hos den person som gör begäran. Enligt principen om uppgiftsminimering (artikel 5.1 c i GDPR) bör endast sådant som är nödvändigt för detta ändamål efterfrågas.
+
+Vänligen meddela mig vilka uppgifter ni behöver för att bekräfta min identitet. Jag bekräftar den gärna på ett sätt som kräver så lite ytterligare information som möjligt, till exempel genom en bekräftelselänk som skickas till denna e-postadress eller med uppgifter som ni redan har.
+
+Mina uppgifter:
+{{name}}
+{{address}}
+
+Med vänliga hälsningar,
+{{name}}

@@ -1,0 +1,22 @@
+# Setaright template: reply to a request for proof of identity, Romanian. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Machine-translated from id_reply.en.txt on 12 November 2026. Not yet reviewed by a lawyer or a native speaker.
+Subject: Solicitarea dumneavoastră de dovadă a identității cu privire la cererea mea din {{request_date}}
+
+Către: {{company}}
+Data: {{today}}
+
+În atenția dumneavoastră:
+
+Mi-ați solicitat dovada identității mele în legătură cu cererea mea din {{request_date}}.
+
+În temeiul articolului 12 alin. (6) din RGPD, pot fi solicitate informații suplimentare necesare pentru confirmarea identității atunci când există îndoieli întemeiate cu privire la identitatea persoanei care formulează cererea. Potrivit principiului reducerii la minimum a datelor (articolul 5 alin. (1) lit. (c) din RGPD), trebuie solicitat doar ceea ce este necesar în acest scop.
+
+Vă rog să-mi comunicați ce date vă sunt necesare pentru a-mi confirma identitatea. Sunt dispus să o confirm într-un mod care necesită cât mai puține date suplimentare posibil, de exemplu printr-un link de confirmare trimis la această adresă de e-mail sau cu ajutorul datelor pe care le dețineți deja.
+
+Datele mele:
+{{name}}
+{{address}}
+
+Cu stimă,
+{{name}}

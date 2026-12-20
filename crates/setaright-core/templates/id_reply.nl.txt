@@ -1,0 +1,22 @@
+# Setaright template: reply to a request for proof of identity, Dutch. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Machine-translated from id_reply.en.txt on 12 November 2026. Not yet reviewed by a lawyer or a native speaker.
+Subject: Uw verzoek om een identiteitsbewijs naar aanleiding van mijn verzoek van {{request_date}}
+
+Aan: {{company}}
+Datum: {{today}}
+
+Geachte,
+
+U heeft mij om een bewijs van mijn identiteit gevraagd in verband met mijn verzoek van {{request_date}}.
+
+Op grond van artikel 12, lid 6, AVG kunnen aanvullende gegevens worden gevraagd om de identiteit te bevestigen wanneer er redelijke twijfel bestaat over de identiteit van de persoon die het verzoek doet. Op grond van het beginsel van minimale gegevensverwerking (artikel 5, lid 1, onder c), AVG) mag alleen worden gevraagd wat daarvoor noodzakelijk is.
+
+Laat mij alstublieft weten welke gegevens u nodig heeft om mijn identiteit te bevestigen. Ik bevestig die graag op een manier waarvoor zo min mogelijk aanvullende gegevens nodig zijn, bijvoorbeeld via een bevestigingslink die naar dit e-mailadres wordt gestuurd of met gegevens die u al heeft.
+
+Mijn gegevens:
+{{name}}
+{{address}}
+
+Met vriendelijke groet,
+{{name}}

@@ -1,0 +1,22 @@
+# Setaright template: reply to a request for proof of identity, Italian. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Machine-translated from id_reply.en.txt on 12 November 2026. Not yet reviewed by a lawyer or a native speaker.
+Subject: La vostra richiesta di prova dell'identità relativa alla mia richiesta del {{request_date}}
+
+A: {{company}}
+Data: {{today}}
+
+A chi di competenza:
+
+Mi avete chiesto una prova della mia identità in relazione alla mia richiesta del {{request_date}}.
+
+Ai sensi dell'Articolo 12(6) del GDPR possono essere richieste ulteriori informazioni per confermare l'identità qualora sussistano ragionevoli dubbi sull'identità della persona che presenta la richiesta. In base al principio di minimizzazione dei dati (Articolo 5(1)(c) del GDPR), deve essere richiesto solo ciò che è necessario a tale scopo.
+
+Vi prego di comunicarmi quali dati vi occorrono per confermare la mia identità. La confermerò volentieri in un modo che richieda il minor numero possibile di dati aggiuntivi, ad esempio tramite un link di conferma inviato a questo indirizzo e-mail o con i dati che già avete.
+
+I miei dati:
+{{name}}
+{{address}}
+
+Cordialmente,
+{{name}}

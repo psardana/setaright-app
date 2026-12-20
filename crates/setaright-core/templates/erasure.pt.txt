@@ -1,0 +1,36 @@
+# Setaright template: erasure request, Portuguese. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Wording from the Datenanfragen.de template pt/erasure-default.txt (CC0-1.0, commit b483762),
+# converted by tools/letters/convert_datenanfragen.py, plain spelling mistakes mended. Not yet reviewed by a lawyer.
+Subject: Pedido de apagamento nos termos do artigo 17.º do RGPD
+
+Para: {{company}}
+Data: {{today}}
+
+A quem possa interessar:
+
+Por este meio, solicito o apagamento imediato dos dados pessoais a meu respeito, de acordo com o artigo 17 do RGPD.
+
+Por favor apague todos os dados pessoais relacionados a mim, conforme definido no artigo 4 (1) do RGPD.
+
+Se concordei com o tratamento dos meus dados pessoais, revogo o referido consentimento.
+
+Eu acho que os requisitos estabelecidos no artigo 17 (1) do RGPD foram cumpridos.
+
+Caso tenha divulgado os dados pessoais afetados a terceiros, vocês devem comunicar minha solicitação de apagamento dos dados pessoais afetados, bem como quaisquer referências a eles, a cada destinatário, conforme estabelecido no artigo 19 do RGPD. Por favor, me informe também sobre esses destinatários.
+
+Se vocês se opuserem à eliminação solicitada, precisarão me justificar.
+
+Minha solicitação inclui explicitamente quaisquer outros serviços e empresas para os quais vocês são os responsáveis, conforme definido no artigo 4 (7) do RGPD.
+
+Conforme estabelecido no artigo 12 (3) do RGPD, vocês devem me confirmar o apagamento sem demora injustificada e, em qualquer caso, no prazo de um mês após a recepção do pedido.
+
+Estou incluindo as seguintes informações necessárias para me identificar:
+{{name}}
+{{address}}
+{{details}}
+
+Se vocês não responderem à minha solicitação dentro do prazo estipulado, reservo-me o direito de tomar uma ação legal contra vocês e de apresentar uma reclamação à autoridade supervisora responsável.
+
+Atenciosamente,
+{{name}}

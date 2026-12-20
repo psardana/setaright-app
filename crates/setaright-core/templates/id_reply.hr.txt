@@ -1,0 +1,22 @@
+# Setaright template: reply to a request for proof of identity, Croatian. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Machine-translated from id_reply.en.txt on 12 November 2026. Not yet reviewed by a lawyer or a native speaker.
+Subject: Vaš zahtjev za dokazom identiteta u vezi s mojim zahtjevom od {{request_date}}
+
+Za: {{company}}
+Datum: {{today}}
+
+Poštovani,
+
+zatražili ste od mene dokaz mojeg identiteta u vezi s mojim zahtjevom od {{request_date}}
+
+Prema članku 12. stavku 6. GDPR-a mogu se zatražiti dodatne informacije radi potvrde identiteta ako postoji opravdana sumnja u identitet osobe koja podnosi zahtjev. Prema načelu smanjenja količine podataka (članak 5. stavak 1. točka (c) GDPR-a) treba tražiti samo ono što je u tu svrhu nužno.
+
+Molim vas da mi kažete koje podatke trebate za potvrdu mojeg identiteta. Rado ću ga potvrditi na način koji zahtijeva što manje dodatnih podataka, na primjer putem poveznice za potvrdu poslane na ovu adresu e-pošte ili podacima koje već imate.
+
+Moji podaci:
+{{name}}
+{{address}}
+
+S poštovanjem,
+{{name}}

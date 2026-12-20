@@ -1,0 +1,22 @@
+# Setaright template: reply to a request for proof of identity, Czech. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Machine-translated from id_reply.en.txt on 12 November 2026. Not yet reviewed by a lawyer or a native speaker.
+Subject: Vaše žádost o doklad totožnosti k mé žádosti ze dne {{request_date}}
+
+Komu: {{company}}
+Datum: {{today}}
+
+Dobrý den,
+
+požádali jste mě o doložení mé totožnosti v souvislosti s mou žádostí ze dne {{request_date}}.
+
+Podle čl. 12 odst. 6 GDPR lze požadovat dodatečné informace potřebné k potvrzení totožnosti, existují-li důvodné pochybnosti o totožnosti osoby, která žádost podává. Podle zásady minimalizace údajů (čl. 5 odst. 1 písm. c) GDPR) je třeba žádat pouze o to, co je pro tento účel nezbytné.
+
+Sdělte mi prosím, které údaje potřebujete k potvrzení mé totožnosti. Ochotně ji potvrdím způsobem, který vyžaduje co nejméně dalších údajů, například prostřednictvím potvrzovacího odkazu zaslaného na tuto e-mailovou adresu nebo pomocí údajů, které již máte k dispozici.
+
+Moje údaje:
+{{name}}
+{{address}}
+
+S pozdravem,
+{{name}}

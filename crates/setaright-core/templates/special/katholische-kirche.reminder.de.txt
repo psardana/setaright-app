@@ -1,0 +1,20 @@
+# Setaright special text "katholische-kirche": reminder, German. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}} {{due_date}} {{request_article}}
+# Wording from the Datenanfragen.de template de/admonition-katholische-kirche.txt (CC0-1.0, commit b483762),
+# converted by tools/letters/convert_datenanfragen.py. Not yet reviewed by a lawyer.
+Subject: Erinnerung an meinen Antrag vom {{request_date}}
+
+An: {{company}}
+Datum: {{today}}
+
+Guten Tag,
+
+am {{request_date}} hatte ich bei Ihnen eine Anfrage nach § {{request_article}} KDG gestellt.
+Leider erhielt ich bisher keine Antwort von Ihnen. Damit ist die Frist von einem Monat nach § 14 Abs. 3 S. 1 KDG überschritten.
+
+Ich wende mich daher hiermit erneut an Sie und bitte Sie, meine Anfrage innerhalb von zwei Wochen ab Eintreffen dieser Mahnung zufriedenstellend zu beantworten, andernfalls behalte ich mir vor rechtliche Schritte gegen Sie einzuleiten und Beschwerde bei der zuständigen Datenschutzaufsichtsbehörde einzureichen.
+
+Vielen Dank.
+
+Mit freundlichen Grüßen
+{{name}}

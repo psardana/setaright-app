@@ -1,0 +1,40 @@
+# Setaright template: erasure request, Spanish. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Wording from the Datenanfragen.de template es/erasure-default.txt (CC0-1.0, commit b483762),
+# converted by tools/letters/convert_datenanfragen.py, plain spelling mistakes mended. Not yet reviewed by a lawyer.
+Subject: Solicitud de supresión según el artículo 17 del RGPD
+
+Para: {{company}}
+Fecha: {{today}}
+
+A quien le interese:
+
+Por la presente estoy pidiendo la eliminación inmediata de los datos personales que me conciernen de acuerdo con el artículo 17 del RGPD.
+
+Por favor eliminad toda la información personal que me concierne como está definido en el artículo 4(1) del RGPD.
+
+Si os he dado mi consentimiento para el procesamiento de mis datos personales, por la presente estoy retirando dicho consentimiento para todo el proceso.
+
+Opino que los requisitos establecidos en el artículo 17 del RGPD se cumplen. Tampoco podéis reclamar una excepción basada en el artículo 17 (3) GDPR, particularmente porque no soy una figura pública.
+
+Si habéis hecho públicos los datos antes mencionados, estáis obligados de conformidad con el artículo 17(2) del RGPD a tomar todas las medidas razonables para informar a otros controladores, incluidos los operadores de motores de búsqueda, que procesan los datos personales enumerados anteriormente, que he solicitado el borrado de todos los enlaces, copias o réplicas. Esto se aplica no solo a las copias exactas de los datos en cuestión, sino también a aquellas de las que se puede derivar la información contenida en los datos en cuestión.
+
+En caso de que hayáis revelado los datos personales afectados a terceros, tenéis que comunicar a cada beneficiario mi petición de la eliminación de datos personales afectados, así como cualquier referencia a ellos, de acuerdo con el artículo 19 del RGPD. Por favor informadme también sobre esos beneficiarios.
+
+Si objetáis a la eliminación solicitada, tenéis que justificármelo.
+
+Mi petición incluye explícitamente cualquier otro servicio y empresa de la que seáis los controladores como está definido en el artículo 4(7) del RGPD.
+
+Como está establecido en el artículo 12(3) del RGPD, tenéis que confirmarme la eliminación sin indebido retraso y en todo caso antes de un mes después de la llegada de la petición.
+
+Incluyo la siguiente información necesaria para identificarme:
+{{name}}
+{{address}}
+{{details}}
+
+Si vosotros no respondéis a mi petición en el periodo establecido, me reservo el derecho de tomar acciones legales contra vosotros y a presentar una queja con la autoridad supervisora responsable.
+
+De antemano, muchas gracias.
+
+Atentamente,
+{{name}}

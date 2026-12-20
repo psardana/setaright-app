@@ -1,0 +1,40 @@
+# Setaright template: erasure request, Italian. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Wording from the Datenanfragen.de template it/erasure-default.txt (CC0-1.0, commit b483762),
+# converted by tools/letters/convert_datenanfragen.py. Not yet reviewed by a lawyer.
+Subject: Richiesta di cancellazione ai sensi dell'articolo 17 del GDPR
+
+A: {{company}}
+Data: {{today}}
+
+A chi di competenza:
+
+Con la presente richiedo l'immediata cancellazione di dati personali riguardanti me secondo l'Articolo 17 del GDPR.
+
+Per favore cancellate tutti i dati personali riguardanti me come definito dall'Articolo 4(1) del GDPR.
+
+Se ho dato consenso al trattamento dei miei dati personali, con la presente ritiro tale consenso per l'intero processo.
+
+Sono dell'opinione che i requisiti esposti nell'Articolo 17(1) del GDPR siano soddisfatti. Non potete neanche esentarvi basandovi sull'Articolo 17(3) del GDPR, in particolare perché non sono un personaggio pubblico.
+
+Se avete reso i dati di cui sopra pubblici, siete obbligati ai sensi dell'Articolo 17(2) del GDPR ad adottare tutte le misure ragionevoli per informare gli altri titolari del trattamento, inclusi operatori di motori di ricerca, che processano i dati personali elencati sopra, che ho richiesto la cancellazione di tutti i collegamenti, copie o repliche. Questo si applica non solo alle copie esatte dei dati in questione, ma anche a quelle da cui è possibile derivare informazioni sui dati in questione.
+
+Nel caso in cui abbiate divulgato i dati interessati a terze parti, dovete comunicare la mia richiesta di cancellazione dei dati personali interessati, così come ogni riferimento ad essi, ad ogni destinatario come stabilito nell'Articolo 19 del GDPR. Per favore datemi anche informazioni su queste terze parti.
+
+Se vi opponete alla cancellazione richiesta, dovete giustificarlo a me.
+
+La mia richiesta include esplicitamente qualsiasi altro servizio e compagnia dei quali voi siete titolari del trattamento come definito dall'Articolo 4(7) del GDPR.
+
+Come previsto dall'Articolo 12(3) del GDPR, dovete confermarmi la cancellazione senza ingiustificato ritardo e, comunque, al più tardi entro un mese dal ricevimento della richiesta stessa.
+
+Includo le seguenti informazioni necessarie a identificarmi:
+{{name}}
+{{address}}
+{{details}}
+
+Se non risponderete alla mia richiesta entro il periodo indicato, io mi riservo il diritto d'intraprendere un'azione legale contro di voi e di presentare un reclamo all'autorità di controllo responsabile.
+
+Grazie in anticipo per il vostro aiuto.
+
+Cordialmente,
+{{name}}

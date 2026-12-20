@@ -1,0 +1,22 @@
+# Setaright template: reply to a request for proof of identity, German. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Ihre Bitte um einen Identitätsnachweis zu meinem Antrag vom {{request_date}}
+
+An: {{company}}
+Datum: {{today}}
+
+Sehr geehrte Damen und Herren,
+
+Sie haben mich zu meinem Antrag vom {{request_date}} um einen Nachweis meiner Identität gebeten.
+
+Nach Art. 12 Abs. 6 DSGVO können zusätzliche Informationen zur Bestätigung der Identität angefordert werden, wenn begründete Zweifel an der Identität bestehen. Nach dem Grundsatz der Datenminimierung (Art. 5 Abs. 1 Buchst. c DSGVO) sollte dabei nur verlangt werden, was für diesen Zweck erforderlich ist.
+
+Bitte teilen Sie mir mit, welche Angaben Sie zur Bestätigung meiner Identität benötigen. Gern bestätige ich meine Identität auf einem Weg, der mit möglichst wenigen zusätzlichen Daten auskommt, zum Beispiel über einen Bestätigungslink an diese E-Mail-Adresse oder durch Angaben, die Ihnen bereits vorliegen.
+
+Meine Angaben:
+{{name}}
+{{address}}
+
+Mit freundlichen Grüßen
+{{name}}

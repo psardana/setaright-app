@@ -1,0 +1,22 @@
+# Setaright template: reply to a request for proof of identity, French. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Machine-translated from id_reply.en.txt on 12 November 2026. Not yet reviewed by a lawyer or a native speaker.
+Subject: Votre demande de justificatif d'identité concernant ma demande du {{request_date}}
+
+À : {{company}}
+Date : {{today}}
+
+À qui de droit :
+
+Vous m'avez demandé un justificatif de mon identité dans le cadre de ma demande du {{request_date}}.
+
+En vertu de l'Article 12, alinéa 6 du RGPD, des informations supplémentaires nécessaires pour confirmer l'identité peuvent être demandées en cas de doutes raisonnables quant à l'identité de la personne qui présente la demande. Conformément au principe de minimisation des données (Article 5, alinéa 1, point c) du RGPD), seul ce qui est nécessaire à cette fin doit être demandé.
+
+Veuillez m'indiquer quelles informations vous sont nécessaires pour confirmer mon identité. Je la confirmerai volontiers d'une manière qui nécessite le moins de données supplémentaires possible, par exemple au moyen d'un lien de confirmation envoyé à cette adresse e-mail ou avec des informations que vous détenez déjà.
+
+Mes coordonnées :
+{{name}}
+{{address}}
+
+Cordialement,
+{{name}}

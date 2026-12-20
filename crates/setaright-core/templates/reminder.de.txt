@@ -1,0 +1,22 @@
+# Setaright template: reminder after the due date, German. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}} {{due_date}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Erinnerung an meinen Antrag vom {{request_date}}
+
+An: {{company}}
+Datum: {{today}}
+
+Sehr geehrte Damen und Herren,
+
+am {{request_date}} habe ich Ihnen einen Antrag nach der Datenschutz-Grundverordnung (DSGVO) geschickt. Nach meiner Berechnung ist die Frist des Art. 12 Abs. 3 DSGVO am {{due_date}} abgelaufen. Eine Antwort in der Sache habe ich bisher nicht erhalten.
+
+Ich bitte Sie, meinen Antrag nun zu beantworten.
+
+Ich weise darauf hin, dass ich das Recht habe, mich bei einer Datenschutzaufsichtsbehörde zu beschweren (Art. 77 DSGVO).
+
+Zu meiner Identifizierung:
+{{name}}
+{{address}}
+
+Mit freundlichen Grüßen
+{{name}}

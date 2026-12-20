@@ -1,0 +1,22 @@
+# Setaright template: answer to a question back from the company, Croatian. Fixed wording; the answer itself is written by you.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Vaše pitanje u vezi s mojim zahtjevom od {{request_date}}
+
+Za: {{company}}
+Datum: {{today}}
+
+Poštovani,
+
+zahvaljujem na Vašoj poruci u vezi s mojim zahtjevom od {{request_date}} Zatražili ste od mene dodatne informacije. Moj odgovor:
+
+[[Ovdje napišite odgovor na pitanje tvrtke. Izbrišite zagrade i ovu napomenu.]]
+
+Molim Vas da nastavite obradu mojeg zahtjeva. Ako Vam treba još nešto od mene, recite mi točno koji podaci su Vam potrebni i zašto.
+
+Moji podaci:
+{{name}}
+{{address}}
+
+S poštovanjem,
+{{name}}

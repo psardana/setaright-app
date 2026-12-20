@@ -4,6 +4,7 @@
 //! Everything that reads, decides, stores or sends lives here; the
 //! programs on top only ask the person and show results.
 
+mod special_texts;
 
 
 pub mod http;
@@ -12,6 +13,7 @@ pub mod ispdb;
 pub mod pdf;
 pub mod providers;
 pub mod secret;
+pub mod templates;
 pub mod tls;
 
 

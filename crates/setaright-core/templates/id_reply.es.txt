@@ -1,0 +1,22 @@
+# Setaright template: reply to a request for proof of identity, Spanish. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Machine-translated from id_reply.en.txt on 12 November 2026. Not yet reviewed by a lawyer or a native speaker.
+Subject: Su solicitud de prueba de identidad en relación con mi solicitud del {{request_date}}
+
+Para: {{company}}
+Fecha: {{today}}
+
+A quien le interese:
+
+Me han pedido una prueba de mi identidad en relación con mi solicitud del {{request_date}}.
+
+Según el artículo 12(6) del RGPD, pueden solicitarse informaciones adicionales para confirmar la identidad cuando existan dudas razonables sobre la identidad de la persona que presenta la solicitud. En virtud del principio de minimización de datos (artículo 5(1)(c) del RGPD), solo debe pedirse lo que sea necesario para ese fin.
+
+Les ruego que me indiquen qué datos necesitan para confirmar mi identidad. Con mucho gusto la confirmaré de una forma que requiera el menor número posible de datos adicionales, por ejemplo mediante un enlace de confirmación enviado a esta dirección de correo electrónico o con datos que ya obren en su poder.
+
+Mis datos:
+{{name}}
+{{address}}
+
+Atentamente,
+{{name}}

@@ -1,0 +1,22 @@
+# Setaright template: answer to a question back from the company, Romanian. Fixed wording; the answer itself is written by you.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Întrebarea dumneavoastră privind cererea mea din {{request_date}}
+
+Către: {{company}}
+Data: {{today}}
+
+Stimați domni,
+
+vă mulțumesc pentru mesajul privind cererea mea din {{request_date}}. Mi-ați cerut informații suplimentare. Răspunsul meu:
+
+[[Scrieți aici răspunsul la întrebarea companiei. Ștergeți parantezele și această notă.]]
+
+Vă rog să continuați soluționarea cererii mele. Dacă mai aveți nevoie de ceva de la mine, vă rog să-mi spuneți exact ce date vă trebuie și de ce.
+
+Datele mele:
+{{name}}
+{{address}}
+
+Cu stimă,
+{{name}}

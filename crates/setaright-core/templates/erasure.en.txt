@@ -1,0 +1,25 @@
+# Setaright template: erasure request, English. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Request for erasure under Article 17 GDPR
+
+To: {{company}}
+Date: {{today}}
+
+Dear Sir or Madam,
+
+I am writing to request the erasure of the personal data you hold about me, under Article 17 of the General Data Protection Regulation (GDPR).
+
+If you keep some of the data because a law requires it, please tell me which data that is and which provision you rely on.
+
+Please confirm the erasure to me.
+
+To help you identify me:
+{{name}}
+{{address}}
+{{details}}
+
+Under Article 12(3) GDPR you are to inform me of the action taken without undue delay and in any event within one month of receipt of this request. Please reply by e-mail to this address.
+
+Yours faithfully,
+{{name}}

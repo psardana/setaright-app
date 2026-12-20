@@ -1,0 +1,19 @@
+# Setaright template: reminder after the due date, Romanian. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}} {{due_date}} {{request_article}}
+# Machine-translated on 12 November 2026 from the English Datenanfragen.de template (CC0-1.0, commit b483762); not yet reviewed by a lawyer or a native speaker.
+Subject: Reamintire: cererea mea din {{request_date}}
+
+Către: {{company}}
+Data: {{today}}
+
+În atenția dumneavoastră:
+
+la data de {{request_date}} v-am trimis o cerere în temeiul articolului {{request_article}} din RGPD.
+Din păcate, până în prezent nu am primit niciun răspuns. Termenul de o lună prevăzut la articolul 12 alin. (3) teza întâi din RGPD a fost, prin urmare, depășit.
+
+Din acest motiv vă contactez din nou. După primirea prezentei somații, vă rog să răspundeți corespunzător cererii mele în termen de două săptămâni. În caz contrar, îmi rezerv dreptul de a întreprinde acțiuni în justiție împotriva dumneavoastră și de a depune o plângere la autoritatea de supraveghere competentă.
+
+Vă mulțumesc.
+
+Cu stimă,
+{{name}}

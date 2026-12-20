@@ -1,0 +1,40 @@
+# Setaright special text "katholische-kirche": erasure, German. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Wording from the Datenanfragen.de template de/erasure-katholische-kirche.txt (CC0-1.0, commit b483762),
+# converted by tools/letters/convert_datenanfragen.py. Not yet reviewed by a lawyer.
+Subject: Löschung meiner Daten nach § 21 KDG
+
+An: {{company}}
+Datum: {{today}}
+
+Guten Tag,
+
+ich stelle hiermit Antrag auf unverzügliche Löschung mich betreffender personenbezogener Daten gemäß § 19 Abs. 1 des Gesetzes über den Kirchlichen Datenschutz (KDG).
+
+Bitte löschen Sie sämtliche mich betreffenden personenbezogenen Daten nach der Definition des § 4 Nr. 1 KDG.
+
+Sollte ich eine Einwilligung zur Verarbeitung meiner Daten erteilt haben, widerrufe ich diese hiermit für den gesamten Prozess der Datenverarbeitung.
+
+Ich bin der Meinung, dass die Voraussetzungen des § 19 Abs. 1 KDG gegeben sind. Sie können auch keinen Ausnahmetatbestand nach § 19 Abs. 3 KDG geltend machen, zumal ich keine Person des öffentlichen Lebens bin.
+
+Falls Sie die betroffenen Daten öffentlich gemacht haben sollten, sind Sie nach § 19 Abs. 2 KDG dazu verpflichtet, alle angemessenen Maßnahmen zu treffen, um andere Verantwortliche, beispielsweise Suchmaschinenbetreiber, welche die oben aufgeführten personenbezogenen Daten verarbeiten, über meinen Antrag auf Löschung aller Links, Kopien oder Replikationen zu informieren. Dies gilt nicht nur für exakte Kopien der betroffenen Daten, sondern auch für solche, aus denen in den betroffenen Daten enthaltene Informationen entnehmbar sind.
+
+Sofern Sie die betroffenen personenbezogenen Daten einem oder mehreren Empfängern im Sinne des § 4 Nr. 11 KDG offengelegt haben, haben Sie meinen Wunsch auf Löschung der genannten personenbezogenen Daten und sämtlicher Verweise darauf nach § 21 KDG auch allen solchen Empfängern mitzuteilen. Bitte informieren Sie mich weiterhin über diese Empfänger.
+
+Sollten Sie die Löschung ablehnen, haben Sie dies mir gegenüber zu begründen.
+
+Meine Anfrage schließt explizit auch sämtliche weiteren Angebote und Unternehmen ein, für die Sie Verantwortlicher im Sinne des § 4 Nr. 9 KDG sind.
+
+Nach § 14 Abs. 3 KDG haben Sie mich unverzüglich, spätestens aber innerhalb eines Monats nach Eingang des Antrags, über die vorgenommenen Löschungen zu informieren.
+
+Zur Identifikation meiner Person habe ich folgende Daten beigefügt:
+{{name}}
+{{address}}
+{{details}}
+
+Sollten Sie meinem Antrag nicht innerhalb der genannten Frist nachkommen, behalte ich mir vor rechtliche Schritte gegen Sie einzuleiten und Beschwerde bei der zuständigen Datenschutzaufsichtsbehörde einzureichen.
+
+Schon im Voraus vielen Dank für Ihre Mühe.
+
+Mit freundlichen Grüßen
+{{name}}

@@ -1,0 +1,22 @@
+# Setaright template: answer to a question back from the company, Greek. Fixed wording; the answer itself is written by you.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Η ερώτησή σας σχετικά με το αίτημά μου της {{request_date}}
+
+Προς: {{company}}
+Ημερομηνία: {{today}}
+
+Αξιότιμοι κύριοι/κυρίες,
+
+σας ευχαριστώ για το μήνυμά σας σχετικά με το αίτημά μου της {{request_date}}. Μου ζητήσατε περαιτέρω πληροφορίες. Η απάντησή μου:
+
+[[Γράψτε εδώ την απάντησή σας στην ερώτηση της εταιρείας. Διαγράψτε τις αγκύλες και αυτή τη σημείωση.]]
+
+Σας ζητώ να συνεχίσετε την εξέταση του αιτήματός μου. Αν χρειάζεστε κάτι ακόμη από εμένα, παρακαλώ πείτε μου ακριβώς ποια στοιχεία χρειάζεστε και γιατί.
+
+Τα στοιχεία μου:
+{{name}}
+{{address}}
+
+Με εκτίμηση,
+{{name}}

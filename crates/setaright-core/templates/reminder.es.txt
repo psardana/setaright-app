@@ -1,0 +1,20 @@
+# Setaright template: reminder after the due date, Spanish. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}} {{due_date}} {{request_article}}
+# Wording from the Datenanfragen.de template es/admonition.txt (CC0-1.0, commit b483762),
+# converted by tools/letters/convert_datenanfragen.py, plain spelling mistakes mended. Not yet reviewed by a lawyer.
+Subject: Recordatorio: mi solicitud del {{request_date}}
+
+Para: {{company}}
+Fecha: {{today}}
+
+A quien le interese:
+
+El día {{request_date}} les envié una petición de acuerdo con el artículo {{request_article}} del RGPD.
+Desafortunadamente, no he recibido una respuesta hasta el momento. El período de un mes de acuerdo con el artículo 12(3) frase 1 del RGPD es por lo tanto excedido.
+
+Es por eso que os estoy contactando de nuevo. Después de la llegada de esta amonestación, responded por favor a mi petición de forma adecuada en un término de dos semanas. De lo contrario, me reservo el derecho de tomar acciones legales contra vosotros y a presentar una queja con la autoridad supervisora responsable.
+
+Muchas gracias por su atención. 
+
+Atentamente,
+{{name}}

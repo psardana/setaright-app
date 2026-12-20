@@ -1,0 +1,22 @@
+# Setaright template: answer to a question back from the company, Swedish. Fixed wording; the answer itself is written by you.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Er fråga om min begäran av den {{request_date}}
+
+Till: {{company}}
+Datum: {{today}}
+
+Hej,
+
+tack för ert meddelande om min begäran av den {{request_date}}. Ni har bett mig om ytterligare uppgifter. Mitt svar:
+
+[[Skriv ditt svar på företagets fråga här. Ta bort hakparenteserna och den här anteckningen.]]
+
+Jag ber er att fortsätta handlägga min begäran. Om ni behöver något mer från mig, berätta exakt vilka uppgifter ni behöver och varför.
+
+Mina uppgifter:
+{{name}}
+{{address}}
+
+Med vänliga hälsningar,
+{{name}}

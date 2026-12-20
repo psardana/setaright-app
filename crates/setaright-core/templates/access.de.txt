@@ -1,0 +1,28 @@
+# Setaright template: access request, German. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Auskunft nach Art. 15 DSGVO
+
+An: {{company}}
+Datum: {{today}}
+
+Sehr geehrte Damen und Herren,
+
+hiermit bitte ich um Auskunft nach Art. 15 der Datenschutz-Grundverordnung (DSGVO).
+
+Bitte teilen Sie mir mit, ob Sie personenbezogene Daten über mich verarbeiten. Falls ja, bitte ich um
+
+1. eine Kopie dieser Daten (Art. 15 Abs. 3 DSGVO) und
+2. die Informationen nach Art. 15 Abs. 1 DSGVO, insbesondere die Verarbeitungszwecke, die Kategorien der Daten, die Empfänger oder Kategorien von Empfängern, die geplante Speicherdauer und die Herkunft der Daten.
+
+Ich möchte mir der Verarbeitung bewusst werden und ihre Rechtmäßigkeit überprüfen können (Erwägungsgrund 63 DSGVO).
+
+Zu meiner Identifizierung:
+{{name}}
+{{address}}
+{{details}}
+
+Nach Art. 12 Abs. 3 DSGVO ist die Auskunft unverzüglich, in jedem Fall aber innerhalb eines Monats nach Eingang dieses Antrags zu erteilen. Bitte antworten Sie mir per E-Mail an diese Adresse.
+
+Mit freundlichen Grüßen
+{{name}}

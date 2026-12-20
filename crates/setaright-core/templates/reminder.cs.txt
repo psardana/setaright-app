@@ -1,0 +1,20 @@
+# Setaright template: reminder after the due date, Czech. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}} {{due_date}} {{request_article}}
+# Wording from the Datenanfragen.de template cs/admonition.txt (CC0-1.0, commit b483762),
+# converted by tools/letters/convert_datenanfragen.py, plain spelling mistakes mended. Not yet reviewed by a lawyer.
+Subject: Upomínka: moje žádost ze dne {{request_date}}
+
+Komu: {{company}}
+Datum: {{today}}
+
+Dobrý den, 
+
+dne {{request_date}} jsem Vám zaslal žádost podle článku {{request_article}} Obecného nařízení o ochraně osobních údajů (GDPR).
+Bohužel jsem zatím neobdržel odpověď. Doba jednoho měsíce podle článku 12, odst. 3, věty 1 GDPR je tedy překročena.
+
+Proto Vás znovu kontaktuji. Po doručení této námitky prosím o odpovídající odpověď na moji žádost do dvou týdnů. Pokud k tomu nedojde, vyhrazuji si právo učinit právní kroky a podat stížnost k odpovídajícímu kontrolnímu orgánu.
+
+Děkuji.
+
+S pozdravem,
+{{name}}

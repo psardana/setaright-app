@@ -1,0 +1,28 @@
+# Setaright template: access request, English. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Subject access request under Article 15 GDPR
+
+To: {{company}}
+Date: {{today}}
+
+Dear Sir or Madam,
+
+I am writing to request access to my personal data under Article 15 of the General Data Protection Regulation (GDPR).
+
+Please tell me whether you process personal data about me. If you do, please send me
+
+1. a copy of that data (Article 15(3) GDPR) and
+2. the information listed in Article 15(1) GDPR, in particular the purposes of the processing, the categories of data, the recipients or categories of recipients, the period for which the data will be stored and the source of the data.
+
+I would like to be aware of the processing and to be able to verify that it is lawful (Recital 63 GDPR).
+
+To help you identify me:
+{{name}}
+{{address}}
+{{details}}
+
+Under Article 12(3) GDPR the information is to be provided without undue delay and in any event within one month of receipt of this request. Please reply by e-mail to this address.
+
+Yours faithfully,
+{{name}}

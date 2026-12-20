@@ -1,0 +1,39 @@
+# Setaright template: erasure request, Romanian. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Machine-translated on 12 November 2026 from the English Datenanfragen.de template (CC0-1.0, commit b483762); not yet reviewed by a lawyer or a native speaker.
+Subject: Cerere de ștergere conform articolului 17 din RGPD
+
+Către: {{company}}
+Data: {{today}}
+
+În atenția dumneavoastră:
+
+Prin prezenta solicit ștergerea imediată a datelor cu caracter personal care mă privesc, în conformitate cu articolul 17 din RGPD.
+
+Vă rog să ștergeți toate datele cu caracter personal care mă privesc, astfel cum sunt definite la articolul 4 alin. (1) din RGPD.
+
+Dacă mi-am dat consimțământul pentru prelucrarea datelor mele cu caracter personal, îmi retrag prin prezenta consimțământul respectiv pentru întreaga prelucrare.
+
+Consider că cerințele prevăzute la articolul 17 alin. (1) din RGPD sunt îndeplinite. Nici nu puteți invoca o excepție întemeiată pe articolul 17 alin. (3) din RGPD, în special întrucât nu sunt o persoană publică.
+
+Dacă ați făcut publice datele menționate mai sus, sunteți obligat, în temeiul articolului 17 alin. (2) din RGPD, să luați toate măsurile rezonabile pentru a informa ceilalți operatori, inclusiv operatorii motoarelor de căutare, care prelucrează datele cu caracter personal enumerate mai sus, că am solicitat ștergerea tuturor linkurilor, copiilor sau reproducerilor. Aceasta se aplică nu numai copiilor exacte ale datelor în cauză, ci și celor din care se pot deduce informațiile cuprinse în datele în cauză.
+
+În cazul în care ați divulgat datele cu caracter personal vizate unor terți, trebuie să comunicați cererea mea de ștergere a datelor cu caracter personal vizate, precum și a oricăror trimiteri la acestea, fiecărui destinatar, conform articolului 19 din RGPD. Vă rog să mă informați și cu privire la acești destinatari.
+
+Dacă vă opuneți ștergerii solicitate, trebuie să-mi justificați acest lucru.
+
+Cererea mea include în mod explicit orice alte servicii și societăți pentru care dumneavoastră sunteți operator, astfel cum este definit la articolul 4 alin. (7) din RGPD.
+
+Astfel cum se prevede la articolul 12 alin. (3) din RGPD, trebuie să-mi confirmați ștergerea fără întârzieri nejustificate și, în orice caz, în termen de o lună de la primirea cererii.
+
+Includ următoarele informații necesare pentru identificarea mea:
+{{name}}
+{{address}}
+{{details}}
+
+Dacă nu răspundeți cererii mele în termenul menționat, îmi rezerv dreptul de a întreprinde acțiuni în justiție împotriva dumneavoastră și de a depune o plângere la autoritatea de supraveghere competentă.
+
+Vă mulțumesc anticipat.
+
+Cu stimă,
+{{name}}

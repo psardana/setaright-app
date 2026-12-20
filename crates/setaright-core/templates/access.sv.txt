@@ -1,0 +1,37 @@
+# Setaright template: access request, Swedish. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Machine-translated on 12 November 2026 from the English Datenanfragen.de template (CC0-1.0, commit b483762); not yet reviewed by a lawyer or a native speaker.
+Subject: Begäran om tillgång enligt artikel 15 i GDPR
+
+Till: {{company}}
+Datum: {{today}}
+
+Till den berörda organisationen:
+
+Härmed begär jag tillgång enligt artikel 15 i GDPR. Vänligen bekräfta huruvida ni behandlar personuppgifter som rör mig (i den mening som avses i artikel 4.1 och 4.2 i GDPR).
+
+Om så är fallet ber jag er, i enlighet med artikel 15.3 i GDPR, att förse mig med en kopia av alla personuppgifter som rör mig och som ni behandlar, inklusive eventuella pseudonymiserade uppgifter om mig enligt artikel 4.5 i GDPR. Jag begär vidare tillgång till följande information enligt artikel 15.1 i GDPR:
+1. ändamålen med behandlingen;
+2. de kategorier av personuppgifter som behandlingen gäller;
+3. de mottagare eller kategorier av mottagare till vilka personuppgifterna har lämnats ut eller ska lämnas ut;
+4. om möjligt, den planerade period under vilken personuppgifterna kommer att lagras, eller, om det inte är möjligt, de kriterier som används för att fastställa denna period;
+5. om personuppgifterna inte har samlats in från den registrerade, all tillgänglig information om varifrån de kommer;
+6. förekomsten av automatiserat beslutsfattande, inbegripet profilering, som avses i artikel 22.1 och 22.4 i GDPR och, åtminstone i dessa fall, meningsfull information om logiken bakom samt betydelsen och de förutsedda följderna av sådan behandling för mig.
+
+Om ni överför mina personuppgifter till ett tredjeland eller en internationell organisation begär jag att bli informerad om de lämpliga skyddsåtgärder som avses i artikel 46 i GDPR i samband med överföringen.
+
+Min begäran omfattar uttryckligen alla andra tjänster och företag för vilka ni är personuppgiftsansvarig enligt definitionen i artikel 4.7 i GDPR.
+
+Enligt artikel 12.3 i GDPR ska ni lämna den begärda informationen till mig utan onödigt dröjsmål och under alla omständigheter inom en månad från det att begäran mottogs. Enligt artikel 15.3 i GDPR ska ni besvara denna begäran utan kostnad för mig.
+
+Jag bifogar följande information som behövs för att identifiera mig:
+{{name}}
+{{address}}
+{{details}}
+
+Om ni inte besvarar min begäran inom den angivna perioden förbehåller jag mig rätten att vidta rättsliga åtgärder mot er och att klaga hos den ansvariga tillsynsmyndigheten.
+
+Tack på förhand.
+
+Med vänliga hälsningar,
+{{name}}

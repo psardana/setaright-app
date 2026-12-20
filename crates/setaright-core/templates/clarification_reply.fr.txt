@@ -1,0 +1,22 @@
+# Setaright template: answer to a question back from the company, French. Fixed wording; the answer itself is written by you.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{request_date}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Votre question concernant ma demande du {{request_date}}
+
+À : {{company}}
+Date : {{today}}
+
+À qui de droit :
+
+je vous remercie de votre message concernant ma demande du {{request_date}}. Vous m'avez demandé des informations complémentaires. Ma réponse :
+
+[[Écrivez ici votre réponse à la question de l'entreprise. Supprimez les crochets et cette note.]]
+
+Je vous prie de poursuivre le traitement de ma demande. Si vous avez besoin d'autre chose de ma part, merci de m'indiquer précisément quelles informations vous sont nécessaires et pourquoi.
+
+Mes coordonnées :
+{{name}}
+{{address}}
+
+Cordialement,
+{{name}}

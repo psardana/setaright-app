@@ -1,0 +1,25 @@
+# Setaright template: erasure request, German. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Prototype wording, not yet reviewed by a lawyer.
+Subject: Löschung meiner Daten nach Art. 17 DSGVO
+
+An: {{company}}
+Datum: {{today}}
+
+Sehr geehrte Damen und Herren,
+
+hiermit verlange ich nach Art. 17 der Datenschutz-Grundverordnung (DSGVO) die Löschung der mich betreffenden personenbezogenen Daten.
+
+Soweit Sie einzelne Daten aufgrund einer gesetzlichen Pflicht weiter aufbewahren, teilen Sie mir bitte mit, um welche Daten es sich handelt und auf welche Vorschrift Sie sich stützen.
+
+Bitte bestätigen Sie mir die Löschung.
+
+Zu meiner Identifizierung:
+{{name}}
+{{address}}
+{{details}}
+
+Nach Art. 12 Abs. 3 DSGVO haben Sie mich unverzüglich, in jedem Fall aber innerhalb eines Monats nach Eingang dieses Antrags über die ergriffenen Maßnahmen zu informieren. Bitte antworten Sie mir per E-Mail an diese Adresse.
+
+Mit freundlichen Grüßen
+{{name}}

@@ -1,0 +1,38 @@
+# Setaright template: access request, Dutch. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Wording from the Datenanfragen.de template nl/access-default.txt (CC0-1.0, commit b483762),
+# converted by tools/letters/convert_datenanfragen.py, plain spelling mistakes mended. Not yet reviewed by a lawyer.
+Subject: Verzoek om inzage op grond van artikel 15 AVG
+
+Aan: {{company}}
+Datum: {{today}}
+
+Geachte,
+
+Ik verzoek hierbij om toegang overeenkomstig met artikel 15 AVG. Bevestig alstublieft of u al dan niet persoonlijke gegevens (zoals gedefinieerd in artikel 4, leden 1 en 2, AVG) over mij verwerkt.
+
+In het geval dat u dat doet, vraag ik hierbij, in overeenstemming met art. 15, lid 3, AVG, een kopie van alle persoonlijke data over mij die jullie verwerken, inclusief eventuele gepseudonimiseerde gegevens over mij op grond van artikel 4, lid 5, AVG. Ik verzoek verder toegang tot de volgende data op grond van artikel 15, lid 1, AVG:
+1. het doel van de gegevensverwerking;
+2. de categorieën van de betrokken persoonlijke gegevens;
+3. de ontvangers of categorieën van ontvangers aan wie de persoonlijke gegevens zijn of zullen worden verstrekt;
+4. waar mogelijk, de beoogde periode waarvoor de persoonlijke gegevens worden opgeslagen, of, indien niet mogelijk, de criteria die worden gebruikt om die periode te bepalen;
+5. in de gevallen waar de persoonsgegevens niet bij de betrokkene worden verzameld, alle beschikbare informatie over hun bron;
+6. het bestaan van geautomatiseerde besluitvorming, inclusief profilering, zoals vermeld in artikel 22, leden 1 en 4, AVG en, ten minste in die gevallen, zinvolle informatie over de betrokken logica, evenals het belang en de beoogde gevolgen van dergelijke verwerking voor mij.
+
+Als u mijn persoonlijke gegevens overdraagt naar een derde land of een internationale organisatie, verzoek ik om te worden geïnformeerd over de passende waarborgen overeenkomstig met artikel 46 AVG betreffende de overdracht.
+
+Mijn verzoek omvat expliciet alle andere diensten en bedrijven waarvoor u de controleur bent zoals gedefinieerd in artikel 4, lid 7, AVG.
+
+Zoals bepaald in artikel 12, lid 3, AVG, moet u mij de gevraagde informatie verstrekken zonder onnodige vertraging en in elk geval binnen een maand na ontvangst van het verzoek. Volgens artikel 15, lid 3, AVG moet u dit verzoek zonder kosten voor mij beantwoorden.
+
+Ik neem de volgende informatie op die nodig is om mij te identificeren:
+{{name}}
+{{address}}
+{{details}}
+
+Als u mijn verzoek niet binnen de vermelde periode beantwoordt, behoud ik het recht om juridische stappen te ondernemen en een klacht tegen u in te dienen bij de daarvoor verantwoordelijke toezichthoudende autoriteit.
+
+Bij voorbaat dank.
+
+Met vriendelijke groet,
+{{name}}

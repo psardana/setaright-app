@@ -1,0 +1,38 @@
+# Setaright special text "katholische-kirche": access, German. Fixed wording.
+# Placeholders: {{company}} {{today}} {{name}} {{address}} {{details}}
+# Wording from the Datenanfragen.de template de/access-katholische-kirche.txt (CC0-1.0, commit b483762),
+# converted by tools/letters/convert_datenanfragen.py. Not yet reviewed by a lawyer.
+Subject: Auskunft nach § 17 KDG
+
+An: {{company}}
+Datum: {{today}}
+
+Guten Tag,
+
+ich bitte hiermit um Auskunft gemäß § 17 des Gesetzes über den Kirchlichen Datenschutz (KDG). Bitte bestätigen Sie mir, ob Sie mich betreffende personenbezogene Daten verarbeiten (vgl. § 4 Nr. 1 und 3 KDG).
+
+Falls dem so sein sollte, stellen Sie mir bitte im Sinne des § 17 Abs. 3 KDG eine Kopie sämtlicher personenbezogener Daten, die Sie zu meiner Person verarbeiten, einschließlich eventueller mich betreffender pseudonymisierter Daten im Sinne des § 4 Nr. 6 KDG, zur Verfügung. Weiterhin bitte ich Sie in diesem Fall im Sinne des § 17 Abs. 1 KDG um Auskunft über:
+1. die Verarbeitungszwecke;
+2. die Kategorien personenbezogener Daten, die verarbeitet werden;
+3. die Empfänger oder Kategorien von Empfängern, gegenüber denen die personenbezogenen Daten offengelegt worden sind oder noch offengelegt werden;
+4. falls möglich die geplante Dauer, für die die personenbezogenen Daten gespeichert werden, oder, falls dies nicht möglich ist, die Kriterien für die Festlegung dieser Dauer;
+5. wenn die personenbezogenen Daten nicht bei mir erhoben wurden, alle verfügbaren Informationen über die Herkunft der Daten;
+6. falls zutreffend, das Bestehen einer automatisierten Entscheidungsfindung einschließlich Profiling gemäß § 24 Absätze 1 und 4 KDG und – sofern gegeben – aussagekräftige Informationen über die involvierte Logik sowie die Tragweite und die angestrebten Auswirkungen einer derartigen Verarbeitung für meine Person.
+
+Sofern Sie meine personenbezogenen Daten an ein Drittland oder an eine internationale Organisation übermitteln, bitte ich gemäß § 17 Abs. 2 KDG über die geeigneten Garantien gemäß § 40 KDG im Zusammenhang mit der Übermittlung unterrichtet zu werden.
+
+Meine Anfrage schließt explizit auch sämtliche weiteren Angebote und Unternehmen ein, für die Sie Verantwortlicher im Sinne des § 4 Nr. 9 KDG sind.
+
+Die Auskunft ist nach § 14 Abs. 3 KDG unverzüglich, in jedem Fall aber innerhalb eines Monats nach Eingang der Anfrage zu erteilen. Sie hat nach § 17 Abs. 3 KDG kostenlos zu erfolgen.
+
+Zur Identifikation meiner Person habe ich folgende Daten beigefügt:
+{{name}}
+{{address}}
+{{details}}
+
+Sollten Sie meiner Anfrage nicht innerhalb der genannten Frist nachkommen, behalte ich mir vor rechtliche Schritte gegen Sie einzuleiten und Beschwerde bei der zuständigen Datenschutzaufsichtsbehörde einzureichen.
+
+Schon im Voraus vielen Dank für Ihre Mühe.
+
+Mit freundlichen Grüßen
+{{name}}

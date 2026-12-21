@@ -16,6 +16,7 @@ pub mod hub;
 pub mod i18n;
 pub mod imap_reader;
 pub mod ispdb;
+pub mod letters;
 pub mod mailer;
 pub mod matching;
 pub mod oauth;

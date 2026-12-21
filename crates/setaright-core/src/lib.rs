@@ -20,6 +20,7 @@ pub mod mailer;
 pub mod matching;
 pub mod oauth;
 pub mod pdf;
+pub mod problems;
 pub mod providers;
 pub mod secret;
 pub mod settings;

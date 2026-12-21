@@ -21,5 +21,6 @@ pub mod secret;
 pub mod store;
 pub mod templates;
 pub mod tls;
+pub mod update_check;
 
 

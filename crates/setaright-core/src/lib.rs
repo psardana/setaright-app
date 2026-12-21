@@ -12,6 +12,7 @@ mod special_texts;
 pub mod dbkey;
 pub mod discover;
 pub mod http;
+pub mod hub;
 pub mod i18n;
 pub mod imap_reader;
 pub mod ispdb;

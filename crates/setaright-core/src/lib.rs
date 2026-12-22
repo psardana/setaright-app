@@ -28,7 +28,10 @@ pub mod secret;
 pub mod settings;
 pub mod store;
 pub mod templates;
+pub mod test_servers;
 pub mod tls;
 pub mod update_check;
 
+#[cfg(any(test, feature = "test-support"))]
+pub mod test_support;
 

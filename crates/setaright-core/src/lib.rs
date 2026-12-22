@@ -19,6 +19,7 @@ pub mod ispdb;
 pub mod letters;
 pub mod mailer;
 pub mod matching;
+pub mod model_download;
 pub mod oauth;
 pub mod pdf;
 pub mod problems;

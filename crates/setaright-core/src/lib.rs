@@ -35,3 +35,5 @@ pub mod update_check;
 #[cfg(any(test, feature = "test-support"))]
 pub mod test_support;
 
+#[cfg(test)]
+mod flow_tests;

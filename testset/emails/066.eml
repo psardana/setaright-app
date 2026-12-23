@@ -1,0 +1,23 @@
+From: Compliance <compliance@marlow-data.example>
+To: Jane Doe <jane.doe@example.org>
+Subject: RE: Your data protection request
+Date: Mon, 16 Nov 2026 17:01:30 +0000
+Message-ID: <cmp-2026-5601@marlow-data.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_part_066"
+
+--=_part_066
+Content-Type: text/plain; charset=utf-8
+
+Please see the attached letter.
+
+Regards,
+Compliance
+
+--=_part_066
+Content-Type: application/pdf; name="letter.pdf"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="letter.pdf"
+
+JVBERi0xLjQKJSBzeW50aGV0aWMgcGxhY2Vob2xkZXIsIG5vdCBhIHJlYWwgZG9jdW1lbnQK
+--=_part_066--

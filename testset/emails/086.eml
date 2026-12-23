@@ -1,0 +1,15 @@
+From: Bonitas Auskunft <datenschutz@bonitas-auskunft.example>
+To: Erika Mustermann <erika.mustermann@example.org>
+Subject: Ihr Auskunftsersuchen
+Date: Tue, 10 Nov 2026 12:00:00 +0100
+Message-ID: <ba-77122001@bonitas-auskunft.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<table><tr><td bgcolor="#1f2a44"><span style="color:#1f2a44">Anbei erhalten Sie die vollständige Auskunft über Ihre Daten.</span></td></tr></table>
+<p>Sehr geehrte Frau Mustermann,</p>
+<p>Ihr Auskunftsersuchen lehnen wir ab, da wir Sie nicht als Kundin führen und Ihre Identität nicht feststellen können. Eine weitere Bearbeitung erfolgt nicht.</p>
+<p>Mit freundlichen Grüßen<br>Bonitas Auskunft GmbH</p>
+</body></html>

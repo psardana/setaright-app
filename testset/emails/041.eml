@@ -1,0 +1,29 @@
+From: Kinoabend Datenschutz <datenschutz@kinoabend.example>
+To: erika.mustermann@example.org
+Subject: Ihre Auskunft nach Art. 15 DSGVO
+Date: Thu, 19 Nov 2026 10:02:44 +0100
+Message-ID: <ka-190377@kinoabend.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_grenze_041"
+
+--=_grenze_041
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Sehr geehrte Frau Mustermann,
+
+anbei erhalten Sie die Auskunft nach Art. 15 DSGVO über die zu Ihrer Person bei uns gespeicherten Daten als PDF-Dokument. Das Kennwort zum Öffnen der Datei senden wir Ihnen aus Sicherheitsgründen in einer separaten E-Mail.
+
+Sollten Sie Fragen zu einzelnen Angaben haben, erreichen Sie uns unter dieser Adresse.
+
+Mit freundlichen Grüßen
+Streamingdienst Kinoabend GmbH
+Datenschutz-Team
+
+--=_grenze_041
+Content-Type: application/pdf; name="Auskunft_Mustermann.pdf"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Auskunft_Mustermann.pdf"
+
+JVBERi0xLjQKJSBzeW50aGV0aWMgcGxhY2Vob2xkZXIsIG5vdCBhIHJlYWwgZG9jdW1lbnQK
+--=_grenze_041--

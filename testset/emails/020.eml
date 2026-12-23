@@ -1,0 +1,20 @@
+From: Fernhill Privacy <privacy-noreply@fernhill.example>
+To: alex.example@example.org
+Subject: Action needed: confirm your privacy request
+Date: Mon, 02 Nov 2026 09:00:12 +0000
+Message-ID: <pv-1120045@fernhill.example>
+Auto-Submitted: auto-generated
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hello,
+
+We received a request to access the personal data linked to this email address.
+
+To confirm that this request really comes from you, please click the link below within 7 days:
+
+https://privacy.fernhill.example/confirm?token=EXAMPLE-TOKEN-0000
+
+If you do not confirm, the request will be closed automatically and no data will be released.
+
+This is an automated email from Fernhill Supermarkets. Replies are not read.

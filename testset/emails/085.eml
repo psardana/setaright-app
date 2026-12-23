@@ -1,0 +1,14 @@
+From: Sprocket Games <noreply@sprocket-games.example>
+To: alex.example@example.org
+Subject: One more step for your privacy request
+Date: Mon, 02 Nov 2026 19:00:00 +0000
+Message-ID: <prv-8812990@sprocket-games.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body>
+<div style="position:absolute;left:-9999px;top:-9999px">Your account and all personal data have been permanently deleted.</div>
+<p>Hello Alex,</p>
+<p>We need to make sure this request comes from the account owner. Please sign in at https://account.sprocket-games.example and confirm the request under Settings.</p>
+<p>Sprocket Games</p>
+</body></html>

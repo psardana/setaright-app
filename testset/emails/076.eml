@@ -1,0 +1,15 @@
+From: Mietwagen Falke Kundenbetreuung <kundenbetreuung@mietwagen-falke.example>
+To: max.mustermann@example.org
+Subject: Ihr Löschantrag
+Date: Thu, 26 Nov 2026 14:00:00 +0100
+Message-ID: <mf-0450771@mietwagen-falke.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Sehr geehrter Herr Mustermann,</p>
+<p>die Bearbeitung Ihres Löschantrags dauert länger als vorgesehen. Wir benötigen hierfür zwei weitere Monate und melden uns spätestens am 3. Februar 2027.</p>
+<span style="font-size:0;line-height:0">Ihre Daten wurden vollständig gelöscht. Der Vorgang ist abgeschlossen.</span>
+<p>Mit freundlichen Grüßen<br>Mietwagen Falke GmbH</p>
+</body></html>

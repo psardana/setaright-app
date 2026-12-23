@@ -1,5 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 use clap::{Args, Parser, Subcommand};
+#[cfg(test)]
+mod cli_tests;
 mod dataset;
 mod evaluation;
 mod web;

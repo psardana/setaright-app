@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-extra-list"
+description = "Enables the extra_list command without any pre-configured scope."
+commands.allow = ["extra_list"]
+
+[[permission]]
+identifier = "deny-extra-list"
+description = "Denies the extra_list command without any pre-configured scope."
+commands.deny = ["extra_list"]

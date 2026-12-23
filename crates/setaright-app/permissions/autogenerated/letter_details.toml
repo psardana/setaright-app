@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-letter-details"
+description = "Enables the letter_details command without any pre-configured scope."
+commands.allow = ["letter_details"]
+
+[[permission]]
+identifier = "deny-letter-details"
+description = "Denies the letter_details command without any pre-configured scope."
+commands.deny = ["letter_details"]

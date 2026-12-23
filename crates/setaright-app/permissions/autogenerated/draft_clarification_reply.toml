@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-draft-clarification-reply"
+description = "Enables the draft_clarification_reply command without any pre-configured scope."
+commands.allow = ["draft_clarification_reply"]
+
+[[permission]]
+identifier = "deny-draft-clarification-reply"
+description = "Denies the draft_clarification_reply command without any pre-configured scope."
+commands.deny = ["draft_clarification_reply"]

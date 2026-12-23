@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-provider-guide"
+description = "Enables the provider_guide command without any pre-configured scope."
+commands.allow = ["provider_guide"]
+
+[[permission]]
+identifier = "deny-provider-guide"
+description = "Denies the provider_guide command without any pre-configured scope."
+commands.deny = ["provider_guide"]

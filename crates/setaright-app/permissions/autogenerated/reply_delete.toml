@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-reply-delete"
+description = "Enables the reply_delete command without any pre-configured scope."
+commands.allow = ["reply_delete"]
+
+[[permission]]
+identifier = "deny-reply-delete"
+description = "Denies the reply_delete command without any pre-configured scope."
+commands.deny = ["reply_delete"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-found-draft"
+description = "Enables the found_draft command without any pre-configured scope."
+commands.allow = ["found_draft"]
+
+[[permission]]
+identifier = "deny-found-draft"
+description = "Denies the found_draft command without any pre-configured scope."
+commands.deny = ["found_draft"]

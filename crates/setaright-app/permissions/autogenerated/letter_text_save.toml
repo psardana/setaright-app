@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-letter-text-save"
+description = "Enables the letter_text_save command without any pre-configured scope."
+commands.allow = ["letter_text_save"]
+
+[[permission]]
+identifier = "deny-letter-text-save"
+description = "Denies the letter_text_save command without any pre-configured scope."
+commands.deny = ["letter_text_save"]

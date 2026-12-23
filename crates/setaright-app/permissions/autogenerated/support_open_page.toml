@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-support-open-page"
+description = "Enables the support_open_page command without any pre-configured scope."
+commands.allow = ["support_open_page"]
+
+[[permission]]
+identifier = "deny-support-open-page"
+description = "Denies the support_open_page command without any pre-configured scope."
+commands.deny = ["support_open_page"]

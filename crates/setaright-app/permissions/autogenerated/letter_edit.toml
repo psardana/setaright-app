@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-letter-edit"
+description = "Enables the letter_edit command without any pre-configured scope."
+commands.allow = ["letter_edit"]
+
+[[permission]]
+identifier = "deny-letter-edit"
+description = "Denies the letter_edit command without any pre-configured scope."
+commands.deny = ["letter_edit"]

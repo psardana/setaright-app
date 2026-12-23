@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-found-clear"
+description = "Enables the found_clear command without any pre-configured scope."
+commands.allow = ["found_clear"]
+
+[[permission]]
+identifier = "deny-found-clear"
+description = "Denies the found_clear command without any pre-configured scope."
+commands.deny = ["found_clear"]

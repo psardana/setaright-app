@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-letter-text-reset"
+description = "Enables the letter_text_reset command without any pre-configured scope."
+commands.allow = ["letter_text_reset"]
+
+[[permission]]
+identifier = "deny-letter-text-reset"
+description = "Denies the letter_text_reset command without any pre-configured scope."
+commands.deny = ["letter_text_reset"]

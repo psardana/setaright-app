@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-scan-mailboxes"
+description = "Enables the scan_mailboxes command without any pre-configured scope."
+commands.allow = ["scan_mailboxes"]
+
+[[permission]]
+identifier = "deny-scan-mailboxes"
+description = "Denies the scan_mailboxes command without any pre-configured scope."
+commands.deny = ["scan_mailboxes"]

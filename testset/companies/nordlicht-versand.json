@@ -1,0 +1,14 @@
+{
+  "slug": "nordlicht-versand",
+  "relevant-countries": ["de", "at"],
+  "categories": ["commerce"],
+  "name": "Nordlicht Versand GmbH",
+  "runs": ["Nordlicht Outlet", "Polarstern Mode"],
+  "address": "Datenschutz\nHafenstraße 1\n00000 Musterstadt\nDeutschland",
+  "email": "datenschutz@nordlicht-versand.example",
+  "web": "https://www.nordlicht-versand.example",
+  "sources": ["https://www.nordlicht-versand.example/datenschutz"],
+  "request-language": "de",
+  "suggested-transport-medium": "email",
+  "quality": "verified"
+}

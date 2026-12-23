@@ -1,0 +1,12 @@
+{
+  "slug": "harbourline-books",
+  "relevant-countries": ["all"],
+  "categories": ["commerce"],
+  "name": "Harbourline Books Ltd",
+  "address": "Privacy Team\n1 Sample Quay\nSampletown XX1 1XX\nUnited Kingdom",
+  "email": "privacy@harbourline-books.example",
+  "web": "https://www.harbourline-books.example",
+  "sources": ["https://www.harbourline-books.example/privacy"],
+  "request-language": "en",
+  "quality": "tested"
+}

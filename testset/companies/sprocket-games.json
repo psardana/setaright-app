@@ -1,0 +1,13 @@
+{
+  "slug": "sprocket-games",
+  "relevant-countries": ["all"],
+  "categories": ["entertainment"],
+  "name": "Sprocket Games Inc.",
+  "address": "Privacy Office\n1 Example Plaza\nSample City\nUnited States",
+  "webform": "https://privacy.sprocket-games.example/requests",
+  "web": "https://www.sprocket-games.example",
+  "sources": ["https://www.sprocket-games.example/privacy"],
+  "request-language": "en",
+  "suggested-transport-medium": "webform",
+  "quality": "verified"
+}

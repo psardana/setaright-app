@@ -1,0 +1,13 @@
+{
+  "slug": "dialogwerk-adressen",
+  "relevant-countries": ["de"],
+  "categories": ["addresses"],
+  "name": "Dialogwerk Adressen GmbH",
+  "address": "Datenschutzbeauftragter\nPostfach 00 00\n00000 Musterstadt\nDeutschland",
+  "email": "info@dialogwerk-adressen.example",
+  "web": "https://www.dialogwerk-adressen.example",
+  "sources": ["https://www.dialogwerk-adressen.example/impressum"],
+  "request-language": "de",
+  "suggested-transport-medium": "letter",
+  "quality": "scraped"
+}

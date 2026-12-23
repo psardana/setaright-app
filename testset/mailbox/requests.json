@@ -1,0 +1,50 @@
+[
+  {
+    "company": "Nordlicht Versand GmbH",
+    "address": "datenschutz@nordlicht-versand.example",
+    "kind": "access",
+    "sent_on": "2026-10-01",
+    "message_id": "<req-r1@example.org>",
+    "subject": "Auskunft nach Art. 15 DSGVO"
+  },
+  {
+    "company": "Copperfield Credit Reference Ltd",
+    "address": "dataprotection@copperfield-credit.example",
+    "kind": "access",
+    "sent_on": "2026-10-01",
+    "message_id": "<req-r2@example.org>",
+    "subject": "Subject access request"
+  },
+  {
+    "company": "Telvia Mobilfunk GmbH",
+    "address": "datenschutz@telvia.example",
+    "kind": "erasure",
+    "sent_on": "2026-10-20",
+    "message_id": "<req-r3@example.org>",
+    "subject": "Löschung meiner Daten nach Art. 17 DSGVO"
+  },
+  {
+    "company": "Quillfeather Hotels",
+    "address": "privacy@quillfeather-hotels.example",
+    "kind": "erasure",
+    "sent_on": "2026-10-26",
+    "message_id": "<req-r4@example.org>",
+    "subject": "Erasure of my personal data"
+  },
+  {
+    "company": "Marlow Data Services",
+    "address": "privacy@marlow-data.example",
+    "kind": "access",
+    "sent_on": "2026-11-02",
+    "message_id": "<req-r5@example.org>",
+    "subject": "Data subject access request"
+  },
+  {
+    "company": "Fitpunkt Studios GmbH",
+    "address": "mitgliederservice@fitpunkt-studios.example",
+    "kind": "access",
+    "sent_on": "2026-11-05",
+    "message_id": "<req-r6@example.org>",
+    "subject": "Auskunft über meine Daten"
+  }
+]

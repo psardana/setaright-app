@@ -1,0 +1,19 @@
+{
+  "slug": "telvia",
+  "relevant-countries": ["de"],
+  "categories": ["telecommunication"],
+  "name": "Telvia Mobilfunk GmbH",
+  "address": "Team Datenschutz\nFunkturmallee 12\n00000 Musterstadt\nDeutschland",
+  "email": "datenschutz@telvia.example",
+  "web": "https://www.telvia.example",
+  "sources": ["https://www.telvia.example/datenschutz"],
+  "required-elements": [
+    { "desc": "Name", "type": "name" },
+    { "desc": "Kundennummer", "type": "input" },
+    { "desc": "Rufnummer", "type": "input", "optional": true }
+  ],
+  "needs-id-document": true,
+  "request-language": "de",
+  "comments": ["Synthetic record for tests."],
+  "quality": "verified"
+}

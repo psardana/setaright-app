@@ -1,0 +1,12 @@
+{
+  "slug": "bergblick-versicherung",
+  "relevant-countries": ["de"],
+  "categories": ["insurance"],
+  "name": "Bergblick Versicherung AG",
+  "runs": ["Bergblick Lebensversicherung AG", "Bergblick Sachversicherung AG", "Bergblick Direkt GmbH"],
+  "address": "Stabsstelle Datenschutz\nAm Gipfel 3\n00000 Musterstadt\nDeutschland",
+  "email": "datenschutz@bergblick-versicherung.example",
+  "web": "https://www.bergblick-versicherung.example",
+  "sources": ["https://www.bergblick-versicherung.example/datenschutz"],
+  "quality": "imported"
+}

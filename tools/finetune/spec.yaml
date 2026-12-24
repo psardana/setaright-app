@@ -1,0 +1,167 @@
+# What a training e-mail may be. tools/finetune/generate.py picks one entry per
+# list for each example; the label is fixed here, before anything is written.
+# Written from the label definitions in crates/setaright-reply/src/model.rs,
+# without looking at testset/.
+name: train
+
+# Share of drafts per language. German and English get more, because the rules
+# decide many of those and such drafts are mostly dropped by `dataset check`.
+languages: {de: 24, en: 22, cs: 5.4, el: 5.4, es: 5.4, fr: 5.4, hr: 5.4, it: 5.4, nl: 5.4, pt: 5.4, ro: 5.4, sv: 5.4}
+
+length:
+  - {weight: 20, text: "very short, 15 to 45 words in all"}
+  - {weight: 35, text: "short, 45 to 110 words"}
+  - {weight: 30, text: "medium, 110 to 220 words"}
+  - {weight: 15, text: "long, 220 to 380 words, with legal or organisational padding around the message"}
+
+wording:
+  - {weight: 25, text: "standard wording, as many companies use it"}
+  - {weight: 45, text: "plain everyday wording; avoid the stock phrases of data protection letters"}
+  - {weight: 30, text: "indirect: the point is clear to a careful reader, but stands in the middle of the text and is not said in a stock phrase"}
+
+style:
+  - {weight: 18, text: "template of a ticket system, with a greeting and closing block that never change"}
+  - {weight: 16, text: "formal letter from a legal or data protection department"}
+  - {weight: 20, text: "short personal note from a support employee"}
+  - {weight: 10, text: "informal tone of a small shop, club or start-up (first name, relaxed)"}
+  - {weight: 8, text: "written in a hurry: lower case in places, a typing mistake or two, no proper closing"}
+  - {weight: 10, text: "public body, insurer or bank: stiff, with department name and opening hours"}
+  - {weight: 10, text: "over-friendly marketing tone"}
+  - {weight: 8, text: "written by a non-native speaker, understandable but slightly off"}
+
+extras:
+  - {weight: 45, text: ""}
+  - {weight: 12, text: "a long signature with phone, managing directors, register number"}
+  - {weight: 10, text: "a confidentiality disclaimer at the end"}
+  - {weight: 8, text: "a notice at the end that says how this company itself handles personal data"}
+  - {weight: 8, text: "a satisfaction survey or an advertisement line at the end"}
+  - {weight: 9, text: "a sentence that cites articles of the GDPR without changing what the e-mail says"}
+  - {weight: 8, text: "a line asking not to reply to this address, in an e-mail that otherwise has real content"}
+
+format: {plain: 55, html: 30, quoted: 15}
+request: {access: 55, erasure: 45}
+ticket_share: 0.5
+
+sectors: [online shop for clothing, electricity supplier, mobile phone provider, gym chain, insurance company, car rental, streaming service, regional newspaper, hotel group, language learning app, credit reference agency, parcel service, dating platform, pharmacy, furniture store, bank, airline, food delivery service, municipal library, sports club, ticket agency, online game, address dealer, software company, dental practice, recruitment agency, loyalty card programme, housing company, travel agency, charity]
+
+labels:
+  auto_reply:
+    weight: 6
+    scenarios:
+      - {text: "out-of-office note of one employee, with a date of return and a colleague to contact in urgent cases"}
+      - {text: "automatic receipt that every sender gets; it says it was generated automatically and that the mailbox is very busy"}
+      - {text: "automatic notice that the office is closed over holidays or a company outing"}
+      - {text: "automatic notice that the sender no longer works at the company and the mailbox is not read"}
+      - {text: "automatic receipt that lists general help pages and opening hours, without asking the person to make the request there"}
+  acknowledged:
+    weight: 13
+    scenarios:
+      - {text: "a person confirms that the request has arrived and says it is being looked at"}
+      - {text: "a person says they have passed the request on to the responsible colleagues"}
+      - {text: "confirms receipt and says the answer will come within the normal one month"}
+      - {text: "confirms receipt and promises to delete the data later, for example after the next system run; nothing has been deleted yet"}
+      - {text: "confirms receipt and promises to send the data later; nothing is sent yet"}
+      - {text: "interim message: still working on it, colleagues in other departments are collecting the data, no extension of the deadline"}
+      - {text: "confirms that the identity has now been checked successfully and that the request is now being worked on"}
+      - {text: "confirms receipt and explains in general how the company handles such requests, including that an ID check or an extension can happen in some cases, but asks for nothing and extends nothing here"}
+      - {text: "a ticket confirmation signed by a named employee that says who will take care of it"}
+  id_requested:
+    weight: 14
+    scenarios:
+      - {text: "asks for a copy of an ID card or passport, other fields may be blacked out", id_kind: id_document_copy}
+      - {text: "cannot match the e-mail address to a customer and asks for the customer or contract number", id_kind: customer_or_contract_number}
+      - {text: "asks for the date of birth to find the right person", id_kind: date_of_birth}
+      - {text: "asks for the current or a former postal address to compare with the records", id_kind: postal_address}
+      - {text: "asks the person to click a confirmation link or to log in once, only to prove that the request comes from them", id_kind: confirmation_link_or_login}
+      - {text: "asks for a letter or form with a handwritten signature", id_kind: signed_letter}
+      - {text: "asks the person to call and answer some security questions", id_kind: other}
+      - {text: "asks the person to write again from the e-mail address the account is registered with", id_kind: other}
+      - {text: "says the request arrived and will be handled, but first asks for an ID copy", also: [acknowledged], id_kind: id_document_copy}
+      - {text: "asks for proof of identity and also asks which of two accounts is meant", also: [clarification_requested], id_kind: customer_or_contract_number}
+      - {text: "says it cannot act on the request until the person has shown who they are", id_kind: id_document_copy}
+      - {text: "asks the person to upload an ID copy through a secure upload page; the request itself need not be made again", id_kind: id_document_copy}
+      - {text: "asks for proof of identity and at the same time extends the deadline", also: [extension_claimed], id_kind: id_document_copy}
+  clarification_requested:
+    weight: 10
+    scenarios:
+      - {text: "asks which data or which period the person means"}
+      - {text: "asks which of the group's companies, shops or brands the request is about"}
+      - {text: "asks whether the person wants a copy of the data, a deletion, or both"}
+      - {text: "asks in which format or by which way the data should be sent"}
+      - {text: "asks whether only the newsletter or the whole customer account should go"}
+      - {text: "confirms receipt and asks one short question about the scope", also: [acknowledged]}
+      - {text: "asks if the person really wants everything deleted, because credit or bonus points would be lost"}
+      - {text: "asks for more detail about the scope and says the answer will take longer than one month", also: [extension_claimed]}
+  extension_claimed:
+    weight: 9
+    scenarios:
+      - {text: "says it needs two more months because the request is complex"}
+      - {text: "says it needs more time because of many requests at once and names a later date, beyond the normal month"}
+      - {text: "apologises that it will not manage within one month and asks for patience for some further weeks"}
+      - {text: "confirms the request and extends the period in the same e-mail", also: [acknowledged]}
+      - {text: "sends a first part of the data and says the rest needs an extra month or two", also: [answered]}
+      - {text: "extends the deadline because an outside service provider has to search old backups"}
+  refused:
+    weight: 12
+    scenarios:
+      - {text: "will not delete because of a running contract or an open invoice"}
+      - {text: "will not give a copy because it considers the request excessive or repeated"}
+      - {text: "says it is not responsible because it only works on behalf of another company, and will do nothing itself"}
+      - {text: "will not delete anything because a law requires it to keep all the records"}
+      - {text: "will not give the information because it would reveal trade secrets or other people's data"}
+      - {text: "says the law does not apply to it and it will therefore not act"}
+      - {text: "wants a fee before doing anything and otherwise will not act"}
+      - {text: "gives some information but says clearly that it will not do the deletion that was asked for", also: [answered]}
+      - {text: "politely says no without using the word refuse or reject"}
+      - {text: "says it will not handle requests from third parties or services and closes the case"}
+  portal_requested:
+    weight: 10
+    scenarios:
+      - {text: "asks the person to make the request again through a web form"}
+      - {text: "says such requests are only accepted in the customer account, under settings"}
+      - {text: "automatic notice that this mailbox does not take such requests and names the online portal to use", also: [auto_reply]}
+      - {text: "thanks the person for the message and points to the privacy centre, where the request has to be entered", also: [acknowledged]}
+      - {text: "says the person can download or delete the data themselves in the app and closes the ticket"}
+      - {text: "asks the person to fill in an attached or linked request form and send it in, instead of the e-mail"}
+  answered:
+    weight: 12
+    scenarios:
+      - {text: "says the attached file contains the personal data that is stored about the person"}
+      - {text: "lists the stored data in the e-mail itself (made-up values)"}
+      - {text: "says nothing is stored about the person"}
+      - {text: "says the search under this e-mail address found no entry"}
+      - {text: "gives a link where the finished copy of the data can be downloaded now"}
+      - {text: "gives the stored data and explains purposes, recipients and storage periods"}
+      - {text: "says it only has the name and e-mail address, and since this request also this correspondence"}
+      - {text: "gives the data and says the account was deleted afterwards as asked", also: [deleted]}
+      - {text: "gives the data, the password for the file comes in a separate message"}
+  deleted:
+    weight: 11
+    scenarios:
+      - {text: "says the account and all data have been deleted"}
+      - {text: "says in casual words that the person is out of the system now"}
+      - {text: "says the data has been deleted, and that only invoices are kept because tax law requires it", exception: true, also: [refused]}
+      - {text: "says the person was taken off the mailing list and the record erased"}
+      - {text: "says the deletion is done and that it has told its service providers"}
+      - {text: "says the data was made anonymous and erased so that nothing points to the person any more"}
+      - {text: "confirms the request of some days ago and reports that the deletion was carried out today", also: [acknowledged]}
+  undeliverable:
+    weight: 3
+    scenarios:
+      - {text: "mail server notice: the mailbox does not exist; with a technical error line"}
+      - {text: "mail server notice: the mailbox is full, delivery was given up"}
+      - {text: "mail gateway notice: the message was rejected by a filter and not delivered"}
+      - {text: "mail server notice: the domain could not be reached for several days, no further attempts"}
+  unclear:
+    weight: 12
+    scenarios:
+      - {text: "advertising or a newsletter that has nothing to do with the request"}
+      - {text: "a customer survey or a request for a review"}
+      - {text: "an order, delivery, booking or invoice message that has nothing to do with the request"}
+      - {text: "only says see attachment or find the document enclosed, without saying what it is"}
+      - {text: "answers a different question, for example about a return or a password"}
+      - {text: "a vague sentence that could mean several things; no receipt, no result, no question"}
+      - {text: "an announcement of new privacy terms or general terms sent to all customers"}
+      - {text: "a marketing attempt to win the customer back that does not say what happens with the request"}
+      - {text: "a message meant for somebody else, sent by mistake"}
+      - {text: "a security notice such as a new login or a changed password"}

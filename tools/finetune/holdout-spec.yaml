@@ -1,0 +1,100 @@
+# The held-out set ft_holdout. Its own situations, styles and sectors, written
+# by a different model than the training data. Never used for training, for
+# the prompt or for the rules.
+name: ft_holdout
+per_language: {de: 22, en: 22, cs: 12, el: 12, es: 12, fr: 12, hr: 12, it: 12, nl: 12, pt: 12, ro: 12, sv: 12}
+
+length:
+  - {weight: 30, text: "two or three sentences"}
+  - {weight: 45, text: "one to three paragraphs"}
+  - {weight: 25, text: "a full page with side remarks"}
+
+wording:
+  - {weight: 100, text: "whatever this particular writer would naturally say"}
+
+style:
+  - {weight: 1, text: "an overworked clerk at a small family business who answers all mail personally"}
+  - {weight: 1, text: "an external data protection officer who answers for a client"}
+  - {weight: 1, text: "a call-centre agent who pastes text blocks together, so the parts do not quite fit"}
+  - {weight: 1, text: "a technician who explains what the database shows"}
+  - {weight: 1, text: "a lawyer who hedges every sentence"}
+  - {weight: 1, text: "a volunteer treasurer of an association"}
+  - {weight: 1, text: "a polite shop owner writing on a phone, short lines"}
+  - {weight: 1, text: "a large corporation's privacy team with numbered paragraphs"}
+
+extras:
+  - {weight: 60, text: ""}
+  - {weight: 15, text: "a remark about something else the customer had going on with the company"}
+  - {weight: 15, text: "an environmental note about printing and a company footer"}
+  - {weight: 10, text: "an apology for a late or lost earlier message"}
+
+format: {plain: 60, html: 25, quoted: 15}
+request: {access: 50, erasure: 50}
+ticket_share: 0.4
+
+sectors: [optician, ski school, water utility, online marketplace for used cars, photo printing service, private school, veterinary clinic, concert hall, crowdfunding platform, garden centre, debt collection agency, weather app, bicycle leasing, ferry operator, wine mail-order, tenant association]
+
+labels:
+  auto_reply:
+    weight: 1
+    scenarios:
+      - {text: "an absence note because of parental leave"}
+      - {text: "a machine-made receipt that only thanks for the message and gives the hotline's hours"}
+  acknowledged:
+    weight: 1.3
+    scenarios:
+      - {text: "says the letter is on the desk of the data protection officer, who is back on Monday and will deal with it"}
+      - {text: "says the IT department has been asked to remove the record next week"}
+      - {text: "thanks for the reminder, the matter is still in progress and an answer comes this week"}
+  id_requested:
+    weight: 1.3
+    scenarios:
+      - {text: "several customers have the same name, so the writer needs the member number", id_kind: customer_or_contract_number}
+      - {text: "the writer wants to see some official document before handing out anything", id_kind: id_document_copy}
+      - {text: "the writer sent a code by text message and needs it back to be sure who is asking", id_kind: other}
+      - {text: "the writer asks when the person was born, since the system searches by that", id_kind: date_of_birth}
+  clarification_requested:
+    weight: 1.2
+    scenarios:
+      - {text: "the writer does not understand what exactly is wanted and asks for an explanation"}
+      - {text: "the customer had two contracts over the years; which one is it about"}
+      - {text: "should the photos or messages in the account be included too"}
+  extension_claimed:
+    weight: 1.1
+    scenarios:
+      - {text: "a move to a new computer system delays the answer until well after the legal month"}
+      - {text: "the paper archive must be searched, so the answer will need up to three months in total"}
+  refused:
+    weight: 1.2
+    scenarios:
+      - {text: "a court case is pending, so nothing will be erased"}
+      - {text: "the same information was sent some months ago and will not be sent again"}
+      - {text: "the writer sees no legal basis for the demand and considers the matter closed"}
+  portal_requested:
+    weight: 1.1
+    scenarios:
+      - {text: "for data protection matters there is a page on the website, the writer cannot take it by e-mail"}
+      - {text: "the customer should send the request through the message box in the customer area"}
+  answered:
+    weight: 1.2
+    scenarios:
+      - {text: "the writer copied the customer's record from the system into the e-mail"}
+      - {text: "the customer is unknown there, not a single entry"}
+      - {text: "the complete file is enclosed as a PDF, with a short explanation of what is in it"}
+  deleted:
+    weight: 1.2
+    scenarios:
+      - {text: "the membership record has been wiped, only the receipts for the tax office remain", exception: true, also: [refused]}
+      - {text: "the profile was taken off the server this morning and cannot be restored"}
+      - {text: "the card index and the computer entry are both gone"}
+  undeliverable:
+    weight: 0.3
+    scenarios:
+      - {text: "a provider's notice that the recipient's address is unknown and the mail comes back"}
+  unclear:
+    weight: 1.1
+    scenarios:
+      - {text: "an invitation to an event of the company"}
+      - {text: "a confusing reply that talks about warranty although the customer asked about data"}
+      - {text: "a reminder to pay a bill, without a word about the request"}
+      - {text: "a message with nothing but a greeting and a file name"}

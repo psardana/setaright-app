@@ -1,0 +1,10 @@
+{
+  "sent": "2026-10-01",
+  "today": "2026-11-13",
+  "id_proof_supplied": "2026-10-12",
+  "replies": [
+    { "received": "2026-10-01", "status": "auto_reply", "confirmed": true },
+    { "received": "2026-10-05", "status": "id_requested", "confirmed": true },
+    { "received": "2026-11-10", "status": "extension_claimed", "confirmed": false }
+  ]
+}

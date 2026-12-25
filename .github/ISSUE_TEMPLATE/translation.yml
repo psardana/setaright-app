@@ -1,0 +1,17 @@
+name: Translation or wording fix
+description: A screen text or letter is wrong in your language
+labels: [translation]
+body:
+  - type: input
+    id: lang
+    attributes:
+      label: Language
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where is the text, and what should it say?
+      description: Screen and button, or the letter and line. A pull request against the .ftl or template file is even better.
+    validations:
+      required: true
